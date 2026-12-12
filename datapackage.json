@@ -300,16 +300,16 @@
             "type": "text",
             "staticData": [
               {
-                "year": 2024,
-                "v": 36,
-                "label": "Emissions trading 36"
+                "year": 2016,
+                "v": 18,
+                "label": "Emissions trading (36 by 2024)"
               }
             ],
             "x": "year",
             "y": "v",
             "text": "label",
-            "dy": -10,
-            "textAnchor": "end",
+            "dy": 18,
+            "textAnchor": "middle",
             "fill": "#2563eb",
             "dx": 0
           }

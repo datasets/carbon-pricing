@@ -1,0 +1,91 @@
+scheme_id,scheme,type,jurisdiction,level,start_year,first_price_year,last_price_year,gases
+arg_tax,Argentina carbon tax,carbon tax,Argentina,national,2018,2018,2022,"CO2, CH4, N2O, HFCs, SF6, PFCs"
+aus_sm,Australia ERF Safeguard Mechanism,emissions trading,Australia,national,,,,"CO2, CH4, N2O, HFCs, SF6, PFCs"
+aus_tax,Australia CPM,carbon tax,Australia,national,2012,2012,2014,"CO2, CH4, N2O"
+aut_ets,Austria National Emissions Trading System (N-EHS),emissions trading,Austria,national,2022,2023,2024,"CO2, CH4, N2O, HFCs, SF6, PFCs"
+can_ab_ets,"Alberta SGER, CCIR and TIER",emissions trading,"Alberta, Canada",subnational,2007,2007,2024,"CO2, CH4, N2O, HFCs, SF6, PFCs"
+can_ab_tax,Alberta carbon tax,carbon tax,"Alberta, Canada",subnational,2017,2017,2019,CO2
+can_bc_ets,BC OBPS,emissions trading,"British Columbia, Canada",subnational,2024,2024,2024,"CO2, CH4, N2O, HFCs, SF6, PFCs"
+can_bc_ggirca,BC GGIRCA,emissions trading,"British Columbia, Canada",subnational,,,,
+can_bc_tax,BC carbon tax,carbon tax,"British Columbia, Canada",subnational,2008,2008,2024,"CO2, CH4, N2O, HFCs, SF6, PFCs"
+can_nb_ets,New Brunswick OBPS,emissions trading,"New Brunswick, Canada",subnational,2021,2021,2024,"CO2, CH4, N2O, SF6, HFCs, PFCs"
+can_nb_tax,New Brunswick carbon tax,carbon tax,"New Brunswick, Canada",subnational,2020,2020,2022,CO2
+can_nl_ets,Newfoundland and Labrador PSS,emissions trading,"Newfoundland and Labrador, Canada",subnational,2019,2019,2024,"CO2, CH4, N2O, SF6, HFCs, PFCs"
+can_nl_tax,Newfoundland and Labrador carbon tax,carbon tax,"Newfoundland and Labrador, Canada",subnational,2019,2019,2022,
+can_ns_ets,Nova Scotia CaT,emissions trading,"Nova Scotia, Canada",subnational,2019,,,"CO2, CH4, N2O, SF6, NF3, HFCs, PFCs"
+can_ns_ets_II,Nova Scotia OBPS,emissions trading,"Nova Scotia, Canada",subnational,2023,2024,2024,"CO2, CH4, N2O, SF6, NF3, HFCs, PFCs"
+can_nt_tax,Northwest Territories carbon tax,carbon tax,"Northwest Territories, Canada",subnational,2019,2019,2024,
+can_obps,Canada federal OBPS,emissions trading,Canada,national,2019,2019,2024,"CO2, CH4, N2O, SF6, HFCs, PFCs, NF3"
+can_on_ets,Ontario EPS,emissions trading,"Ontario, Canada",subnational,2022,,,
+can_pe_tax,Prince Edward Island carbon tax,carbon tax,"Prince Edward Island, Canada",subnational,2019,2019,2022,
+can_qc_ets,Quebec CaT,emissions trading,"Quebec, Canada",subnational,2013,,,"CO2, CH4, N2O, SF6, HFCs, PFCs, NF3"
+can_sk_ets,Saskatchewan OBPS,emissions trading,"Saskatchewan, Canada",subnational,2019,2019,2024,
+can_tax_I,Canada federal fuel charge,carbon tax,Canada (most provinces),national,2019,2019,2024,"CO2, CH4, N2O, SF6, HFCs, PFCs, NF3"
+can_tax_II,Canada federal fuel charge,carbon tax,Canada (Yukon and Nunavut),national,2019,2019,2024,"CO2, CH4, N2O, SF6, HFCs, PFCs, NF3"
+che_ets,Switzerland ETS,emissions trading,Switzerland,national,2008,2014,2024,"CO2, N2O, CH4, HFCs, NF3, SF6, PFCs"
+che_tax,Switzerland carbon tax,carbon tax,Switzerland,national,2008,2008,2024,CO2
+chl_tax,Chile carbon tax,carbon tax,Chile,national,2017,2017,2024,CO2
+chn_bj_ets,Beijing pilot ETS,emissions trading,"Beijing, China",subnational,2013,,,CO2
+chn_cq_ets,Chongqing pilot ETS,emissions trading,"Chongqing, China",subnational,2014,,,"CO2, CH4, N2O, HFCs, PFCs, SF6"
+chn_ets,China national ETS,emissions trading,China,national,2021,,,CO2
+chn_fj_ets,Fujian pilot ETS,emissions trading,"Fujian, China",subnational,2016,,,CO2
+chn_gd_ets,Guangdong pilot ETS,emissions trading,"Guangdong, China",subnational,2013,,,CO2
+chn_hb_ets,Hubei pilot ETS,emissions trading,"Hubei, China",subnational,2014,,,CO2
+chn_sh_ets,Shanghai pilot ETS,emissions trading,"Shanghai, China",subnational,2013,,,CO2
+chn_sz_ets,Shenzhen pilot ETS,emissions trading,"Shenzhen, China",subnational,2013,,,CO2
+chn_tj_ets,Tianjin pilot ETS,emissions trading,"Tianjin, China",subnational,2013,,,CO2
+col_tax,Colombia carbon tax,carbon tax,Colombia,national,2017,2017,2024,"CO2, CH4, N2O, SF6, HFCs, PFCs, NF3"
+deu_ets,Germany ETS,emissions trading,Germany,national,2021,2021,2021,CO2
+dnk_tax,Denmark carbon tax,carbon tax,Denmark,national,1992,1992,2024,CO2
+dnk_tax_II,Denmark F-gases tax,carbon tax,Denmark,national,,,,"SF6, HFCs, PFCs"
+esp_tax,Spain carbon tax,carbon tax,Spain,national,2014,2014,2024,"HFCs, PFCs, SF6"
+est_tax,Estonia carbon tax,carbon tax,Estonia,national,2000,2000,2024,CO2
+eu_ets,EU ETS,emissions trading,European Union,supranational,2005,,,"CO2, N2O, PFCs"
+fin_tax,Finland carbon tax,carbon tax,Finland,national,1990,1990,2024,CO2
+fra_tax,France carbon tax,carbon tax,France,national,2014,2014,2024,CO2
+gbr_ets,UK ETS,emissions trading,United Kingdom,national,2021,2021,2021,"CO2, N2O, PFCs"
+gbr_tax,UK carbon price floor,carbon tax,United Kingdom,national,2013,2013,2024,CO2
+hun_tax,Hungary carbon tax,carbon tax,Hungary,national,2023,2024,2024,
+idn_ets,Indonesia ETS (power sector),emissions trading,Indonesia,national,2023,2023,2024,
+irl_tax,Ireland carbon tax,carbon tax,Ireland,national,2010,2010,2024,CO2
+isl_tax,Iceland carbon tax,carbon tax,Iceland,national,2010,2010,2024,CO2
+isl_tax_II,Iceland tax on F-gases,carbon tax,Iceland,national,,,,"SF6, HFCs, PFCs"
+jpn_sai_ets,Saitama ETS,emissions trading,"Saitama, Japan",subnational,2011,,,CO2
+jpn_tax,Japan carbon tax,carbon tax,Japan,national,2012,2012,2024,CO2
+jpn_tok_ets,Tokyo CaT,emissions trading,"Tokyo, Japan",subnational,,,,CO2
+kaz_ets,Kazakhstan ETS,emissions trading,Kazakhstan,national,2013,2013,2022,CO2
+kor_ets,Korea ETS,emissions trading,South Korea,national,2015,,,"CO2, CH4, N2O, PFCs, HFCs, SF6"
+lie_tax,Liechtenstein carbon tax,carbon tax,Liechtenstein,national,2008,2008,2024,CO2
+lux_tax,Luxembourg carbon tax,carbon tax,Luxembourg,national,2021,2021,2024,CO2
+lva_tax,Latvia carbon tax,carbon tax,Latvia,national,2004,2006,2024,CO2
+mex_bc_tax,Baja California,carbon tax,"Baja California, Mexico",subnational,2020,2020,2022,CO2
+mex_dg_tax,Durango carbon tax,carbon tax,"Durango, Mexico",subnational,2022,2024,2024,"CO2, CH4, N2O"
+mex_ets,Mexico pilot ETS,emissions trading,Mexico,national,2020,,,CO2
+mex_gj_tax,Guanajuato carbon tax,carbon tax,"Guanajuato, Mexico",subnational,2023,2023,2024,
+mex_qe_tax,Querétaro carbon tax,carbon tax,"Querétaro, Mexico",subnational,2022,2023,2024,
+mex_sm_tax,State of Mexico carbon tax,carbon tax,"State of Mexico, Mexico",subnational,2022,2022,2024,
+mex_tax,Mexico carbon tax,carbon tax,Mexico,national,2014,2014,2022,CO2
+mex_tm_tax,Tamaulipas,carbon tax,"Tamaulipas, Mexico",subnational,2021,2021,2022,"CO2, CH4, N2O, HFCs, PFCs, SF6"
+mex_yu_tax,Yucatan carbon tax,carbon tax,"Yucatán, Mexico",subnational,2022,2022,2024,"CO2, CH4, N2O, HFCs, PFCs, SF6, NF3"
+mex_za_tax,Zacatecas carbon tax,carbon tax,"Zacatecas, Mexico",subnational,2017,2017,2024,"CO2, CH4, N2O, HFCs, PFCs, SF6, NF3"
+mne_ets,Montenegro,emissions trading,Montenegro,national,2020,2024,2024,
+nld_tax,Netherlands carbon tax - industry,carbon tax,Netherlands,national,2021,2021,2021,"CO2, N2O"
+nld_tax_II,Netherlands minimum CO2 price - electricity,carbon tax,Netherlands,national,2022,2022,2022,CO2
+nor_tax_I,Norway carbon tax,carbon tax,Norway,national,1991,1991,2022,CO2
+nor_tax_II,Norway carbon tax,carbon tax,Norway,national,1991,,,CO2
+nzl_ets,New Zealand ETS,emissions trading,New Zealand,national,2008,,,"CO2, CH4, N2O, SF6, HFCs, PFCs"
+pol_tax,Poland carbon tax,carbon tax,Poland,national,1990,1993,2024,CO2
+prt_tax,Portugal carbon tax,carbon tax,Portugal,national,2015,2015,2024,CO2
+sgp_tax,Singapore carbon tax,carbon tax,Singapore,national,2019,2019,2024,"CO2, CH4, N2O, SF6, HFCs, PFCs, NF3"
+slo_tax,Slovenia carbon tax,carbon tax,Slovenia,national,1996,1997,2024,CO2
+swe_tax,Sweden carbon tax,carbon tax,Sweden,national,1991,1991,2024,CO2
+twn_tax,Taiwan carbon fee,carbon tax,Taiwan,national,2025,,,
+ukr_tax,Ukraine carbon tax,carbon tax,Ukraine,national,2011,2011,2024,CO2
+ury_tax,Uruguay CO2 tax,carbon tax,Uruguay,national,2022,2022,2024,CO2
+usa_ca_ets,California CaT,emissions trading,"California, United States",subnational,2012,2013,2024,"CO2, CH4, N2O, SF6, HFCs, PFCs, NF3"
+usa_ma_ets,Massachusetts ETS,emissions trading,"Massachusetts, United States",subnational,2018,2019,2024,CO2
+usa_or_ets,Oregon Climate Protection Program,emissions trading,"Oregon, United States",subnational,2022,,,"CO2, CH4, N2O, HFCs, PFCs, SF6"
+usa_rggi,RGGI,emissions trading,Northeastern US states (RGGI),subnational,2009,2009,2024,CO2
+usa_va_ets,Virginia ETS,emissions trading,"Virginia, United States",subnational,,,,
+usa_wa_car,Washington Cap-and-Invest Program,emissions trading,"Washington, United States",subnational,2023,2023,2024,
+zaf_tax,South Africa carbon tax,carbon tax,South Africa,national,2019,2019,2024,CO2

@@ -1,0 +1,1559 @@
+scheme_id,year,gas,fuel,rate,currency
+arg_tax,2018,CO2,Natural gas,0,USD
+arg_tax,2018,CO2,Oil,10,USD
+arg_tax,2019,CO2,Coal,6.24,USD
+arg_tax,2019,CO2,Natural gas,0,USD
+arg_tax,2019,CO2,Oil,6,USD
+arg_tax,2020,CO2,Coal,5.94,USD
+arg_tax,2020,CO2,Natural gas,0,USD
+arg_tax,2020,CO2,Oil,6,USD
+arg_tax,2021,CO2,Coal,5.5,USD
+arg_tax,2021,CO2,Natural gas,0,USD
+arg_tax,2021,CO2,Oil,5.5,USD
+arg_tax,2022,CO2,Coal,5,USD
+arg_tax,2022,CO2,Natural gas,0,USD
+arg_tax,2022,CO2,Oil,5,USD
+aus_tax,2012,CO2,Coal,23,AUD
+aus_tax,2012,CO2,Natural gas,23,AUD
+aus_tax,2012,CO2,Oil,23,AUD
+aus_tax,2013,CO2,Coal,23,AUD
+aus_tax,2013,CO2,Natural gas,23,AUD
+aus_tax,2013,CO2,Oil,23,AUD
+aus_tax,2014,CO2,Coal,24.15,AUD
+aus_tax,2014,CO2,Natural gas,24.15,AUD
+aus_tax,2014,CO2,Oil,24.15,AUD
+can_ab_tax,2017,CO2,Coal,20,CAD
+can_ab_tax,2017,CO2,Natural gas,20,CAD
+can_ab_tax,2017,CO2,Oil,20,CAD
+can_ab_tax,2018,CO2,Coal,30,CAD
+can_ab_tax,2018,CO2,Natural gas,30,CAD
+can_ab_tax,2018,CO2,Oil,30,CAD
+can_ab_tax,2019,CO2,Coal,30,CAD
+can_ab_tax,2019,CO2,Natural gas,30,CAD
+can_ab_tax,2019,CO2,Oil,30,CAD
+can_bc_tax,2008,CO2,Coal,7.51,CAD
+can_bc_tax,2008,CO2,Natural gas,7.51,CAD
+can_bc_tax,2008,CO2,Oil,7.51,CAD
+can_bc_tax,2009,CO2,Coal,13.7,CAD
+can_bc_tax,2009,CO2,Natural gas,13.7,CAD
+can_bc_tax,2009,CO2,Oil,13.7,CAD
+can_bc_tax,2010,CO2,Coal,18.67,CAD
+can_bc_tax,2010,CO2,Natural gas,18.67,CAD
+can_bc_tax,2010,CO2,Oil,18.67,CAD
+can_bc_tax,2011,CO2,Coal,23.64,CAD
+can_bc_tax,2011,CO2,Natural gas,23.64,CAD
+can_bc_tax,2011,CO2,Oil,23.64,CAD
+can_bc_tax,2012,CO2,Coal,28.68,CAD
+can_bc_tax,2012,CO2,Natural gas,28.68,CAD
+can_bc_tax,2012,CO2,Oil,28.68,CAD
+can_bc_tax,2013,CO2,Coal,29.84,CAD
+can_bc_tax,2013,CO2,Natural gas,29.84,CAD
+can_bc_tax,2013,CO2,Oil,29.84,CAD
+can_bc_tax,2014,CO2,Coal,29.84,CAD
+can_bc_tax,2014,CO2,Natural gas,29.84,CAD
+can_bc_tax,2014,CO2,Oil,29.84,CAD
+can_bc_tax,2015,CO2,Coal,29.84,CAD
+can_bc_tax,2015,CO2,Natural gas,29.84,CAD
+can_bc_tax,2015,CO2,Oil,29.84,CAD
+can_bc_tax,2016,CO2,Coal,29.92,CAD
+can_bc_tax,2016,CO2,Natural gas,29.92,CAD
+can_bc_tax,2016,CO2,Oil,29.92,CAD
+can_bc_tax,2017,CO2,Coal,29.84,CAD
+can_bc_tax,2017,CO2,Natural gas,29.84,CAD
+can_bc_tax,2017,CO2,Oil,29.84,CAD
+can_bc_tax,2018,CO2,Coal,33.59,CAD
+can_bc_tax,2018,CO2,Natural gas,33.59,CAD
+can_bc_tax,2018,CO2,Oil,33.59,CAD
+can_bc_tax,2019,CO2,Coal,38.56,CAD
+can_bc_tax,2019,CO2,Natural gas,38.56,CAD
+can_bc_tax,2019,CO2,Oil,38.56,CAD
+can_bc_tax,2020,CO2,Coal,39.89,CAD
+can_bc_tax,2020,CO2,Natural gas,39.89,CAD
+can_bc_tax,2020,CO2,Oil,39.89,CAD
+can_bc_tax,2021,CO2,Coal,43.53,CAD
+can_bc_tax,2021,CO2,Natural gas,43.53,CAD
+can_bc_tax,2021,CO2,Oil,43.53,CAD
+can_bc_tax,2022,CO2,Coal,48.51,CAD
+can_bc_tax,2022,CO2,Natural gas,48.51,CAD
+can_bc_tax,2022,CO2,Oil,48.51,CAD
+can_bc_tax,2023,CO2,Coal,60.99,CAD
+can_bc_tax,2023,CO2,Natural gas,60.99,CAD
+can_bc_tax,2023,CO2,Oil,60.99,CAD
+can_bc_tax,2024,CO2,Coal,76.08,CAD
+can_bc_tax,2024,CO2,Natural gas,76.08,CAD
+can_bc_tax,2024,CO2,Oil,76.08,CAD
+can_nb_tax,2020,CO2,Coal,30,CAD
+can_nb_tax,2020,CO2,Natural gas,30,CAD
+can_nb_tax,2020,CO2,Oil,30,CAD
+can_nb_tax,2021,CO2,Coal,40,CAD
+can_nb_tax,2021,CO2,Natural gas,40,CAD
+can_nb_tax,2021,CO2,Oil,40,CAD
+can_nb_tax,2022,CO2,Coal,50,CAD
+can_nb_tax,2022,CO2,Natural gas,50,CAD
+can_nb_tax,2022,CO2,Oil,50,CAD
+can_nl_tax,2019,CO2,Coal,20,CAD
+can_nl_tax,2019,CO2,Natural gas,20,CAD
+can_nl_tax,2019,CO2,Oil,20,CAD
+can_nl_tax,2020,CO2,Coal,30,CAD
+can_nl_tax,2020,CO2,Natural gas,30,CAD
+can_nl_tax,2020,CO2,Oil,30,CAD
+can_nl_tax,2021,CO2,Coal,40,CAD
+can_nl_tax,2021,CO2,Natural gas,40,CAD
+can_nl_tax,2021,CO2,Oil,40,CAD
+can_nl_tax,2022,CO2,Coal,50,CAD
+can_nl_tax,2022,CO2,Natural gas,50,CAD
+can_nl_tax,2022,CO2,Oil,50,CAD
+can_nt_tax,2019,CO2,Coal,20,CAD
+can_nt_tax,2019,CO2,Natural gas,20,CAD
+can_nt_tax,2019,CO2,Oil,20,CAD
+can_nt_tax,2020,CO2,Coal,30,CAD
+can_nt_tax,2020,CO2,Natural gas,30,CAD
+can_nt_tax,2020,CO2,Oil,30,CAD
+can_nt_tax,2021,CO2,Coal,40,CAD
+can_nt_tax,2021,CO2,Natural gas,40,CAD
+can_nt_tax,2021,CO2,Oil,40,CAD
+can_nt_tax,2022,CO2,Coal,50,CAD
+can_nt_tax,2022,CO2,Natural gas,50,CAD
+can_nt_tax,2022,CO2,Oil,50,CAD
+can_nt_tax,2023,CO2,Coal,65,CAD
+can_nt_tax,2023,CO2,Natural gas,65,CAD
+can_nt_tax,2023,CO2,Oil,65,CAD
+can_nt_tax,2024,CO2,Coal,80,CAD
+can_nt_tax,2024,CO2,Natural gas,80,CAD
+can_nt_tax,2024,CO2,Oil,80,CAD
+can_pe_tax,2019,CO2,Coal,20,CAD
+can_pe_tax,2019,CO2,Natural gas,20,CAD
+can_pe_tax,2019,CO2,Oil,20,CAD
+can_pe_tax,2020,CO2,Coal,30,CAD
+can_pe_tax,2020,CO2,Natural gas,30,CAD
+can_pe_tax,2020,CO2,Oil,30,CAD
+can_pe_tax,2021,CO2,Coal,30,CAD
+can_pe_tax,2021,CO2,Natural gas,30,CAD
+can_pe_tax,2021,CO2,Oil,30,CAD
+can_pe_tax,2022,CO2,Coal,30,CAD
+can_pe_tax,2022,CO2,Natural gas,30,CAD
+can_pe_tax,2022,CO2,Oil,30,CAD
+can_tax_I,2019,CO2,Coal,20,CAD
+can_tax_I,2019,CO2,Natural gas,20,CAD
+can_tax_I,2019,CO2,Oil,20,CAD
+can_tax_I,2020,CO2,Coal,30,CAD
+can_tax_I,2020,CO2,Natural gas,30,CAD
+can_tax_I,2020,CO2,Oil,30,CAD
+can_tax_I,2021,CO2,Coal,40,CAD
+can_tax_I,2021,CO2,Natural gas,40,CAD
+can_tax_I,2021,CO2,Oil,40,CAD
+can_tax_I,2022,CO2,Coal,50,CAD
+can_tax_I,2022,CO2,Natural gas,50,CAD
+can_tax_I,2022,CO2,Oil,50,CAD
+can_tax_I,2023,CO2,Coal,65,CAD
+can_tax_I,2023,CO2,Natural gas,65,CAD
+can_tax_I,2023,CO2,Oil,65,CAD
+can_tax_I,2024,CO2,Coal,80,CAD
+can_tax_I,2024,CO2,Natural gas,80,CAD
+can_tax_I,2024,CO2,Oil,80,CAD
+can_tax_II,2019,CO2,Coal,20,CAD
+can_tax_II,2019,CO2,Natural gas,20,CAD
+can_tax_II,2019,CO2,Oil,20,CAD
+can_tax_II,2020,CO2,Coal,30,CAD
+can_tax_II,2020,CO2,Natural gas,30,CAD
+can_tax_II,2020,CO2,Oil,30,CAD
+can_tax_II,2021,CO2,Coal,40,CAD
+can_tax_II,2021,CO2,Natural gas,40,CAD
+can_tax_II,2021,CO2,Oil,40,CAD
+can_tax_II,2022,CO2,Coal,50,CAD
+can_tax_II,2022,CO2,Natural gas,50,CAD
+can_tax_II,2022,CO2,Oil,50,CAD
+can_tax_II,2023,CO2,Coal,65,CAD
+can_tax_II,2023,CO2,Natural gas,65,CAD
+can_tax_II,2023,CO2,Oil,65,CAD
+can_tax_II,2024,CO2,Coal,80,CAD
+can_tax_II,2024,CO2,Natural gas,80,CAD
+can_tax_II,2024,CO2,Oil,80,CAD
+che_tax,2008,CO2,Coal,12,CHF
+che_tax,2008,CO2,Natural gas,12,CHF
+che_tax,2008,CO2,Oil,12,CHF
+che_tax,2009,CO2,Coal,12,CHF
+che_tax,2009,CO2,Natural gas,12,CHF
+che_tax,2009,CO2,Oil,12,CHF
+che_tax,2010,CO2,Coal,36,CHF
+che_tax,2010,CO2,Natural gas,36,CHF
+che_tax,2010,CO2,Oil,36,CHF
+che_tax,2011,CO2,Coal,36,CHF
+che_tax,2011,CO2,Natural gas,36,CHF
+che_tax,2011,CO2,Oil,36,CHF
+che_tax,2012,CO2,Coal,36,CHF
+che_tax,2012,CO2,Natural gas,36,CHF
+che_tax,2012,CO2,Oil,36,CHF
+che_tax,2013,CO2,Coal,36,CHF
+che_tax,2013,CO2,Natural gas,36,CHF
+che_tax,2013,CO2,Oil,36,CHF
+che_tax,2014,CO2,Coal,60,CHF
+che_tax,2014,CO2,Natural gas,60,CHF
+che_tax,2014,CO2,Oil,60,CHF
+che_tax,2015,CO2,Coal,60,CHF
+che_tax,2015,CO2,Natural gas,60,CHF
+che_tax,2015,CO2,Oil,60,CHF
+che_tax,2016,CO2,Coal,84,CHF
+che_tax,2016,CO2,Natural gas,84,CHF
+che_tax,2016,CO2,Oil,84,CHF
+che_tax,2017,CO2,Coal,84,CHF
+che_tax,2017,CO2,Natural gas,84,CHF
+che_tax,2017,CO2,Oil,84,CHF
+che_tax,2018,CO2,Coal,96,CHF
+che_tax,2018,CO2,Natural gas,96,CHF
+che_tax,2018,CO2,Oil,96,CHF
+che_tax,2019,CO2,Coal,96,CHF
+che_tax,2019,CO2,Natural gas,96,CHF
+che_tax,2019,CO2,Oil,96,CHF
+che_tax,2020,CO2,Coal,96,CHF
+che_tax,2020,CO2,Natural gas,96,CHF
+che_tax,2020,CO2,Oil,96,CHF
+che_tax,2021,CO2,Coal,96,CHF
+che_tax,2021,CO2,Natural gas,96,CHF
+che_tax,2021,CO2,Oil,96,CHF
+che_tax,2022,CO2,Coal,120,CHF
+che_tax,2022,CO2,Natural gas,120,CHF
+che_tax,2022,CO2,Oil,120,CHF
+che_tax,2023,CO2,Coal,120,CHF
+che_tax,2023,CO2,Natural gas,120,CHF
+che_tax,2023,CO2,Oil,120,CHF
+che_tax,2024,CO2,Coal,120,CHF
+che_tax,2024,CO2,Natural gas,120,CHF
+che_tax,2024,CO2,Oil,120,CHF
+chl_tax,2017,CO2,Coal,5,USD
+chl_tax,2017,CO2,Natural gas,5,USD
+chl_tax,2017,CO2,Oil,5,USD
+chl_tax,2018,CO2,Coal,5,USD
+chl_tax,2018,CO2,Natural gas,5,USD
+chl_tax,2018,CO2,Oil,5,USD
+chl_tax,2019,CO2,Coal,5,USD
+chl_tax,2019,CO2,Natural gas,5,USD
+chl_tax,2019,CO2,Oil,5,USD
+chl_tax,2020,CO2,Coal,5,USD
+chl_tax,2020,CO2,Natural gas,5,USD
+chl_tax,2020,CO2,Oil,5,USD
+chl_tax,2021,CO2,Coal,5,USD
+chl_tax,2021,CO2,Natural gas,5,USD
+chl_tax,2021,CO2,Oil,5,USD
+chl_tax,2022,CO2,Coal,5,USD
+chl_tax,2022,CO2,Natural gas,5,USD
+chl_tax,2022,CO2,Oil,5,USD
+chl_tax,2023,CO2,Coal,5,USD
+chl_tax,2023,CO2,Natural gas,5,USD
+chl_tax,2023,CO2,Oil,5,USD
+chl_tax,2024,CO2,Coal,5,USD
+chl_tax,2024,CO2,Natural gas,5,USD
+chl_tax,2024,CO2,Oil,5,USD
+col_tax,2017,CO2,Natural gas,15000,COP
+col_tax,2017,CO2,Oil,15000,COP
+col_tax,2018,CO2,Natural gas,15764,COP
+col_tax,2018,CO2,Oil,15764,COP
+col_tax,2019,CO2,Natural gas,16422,COP
+col_tax,2019,CO2,Oil,16422,COP
+col_tax,2020,CO2,Natural gas,17211,COP
+col_tax,2020,CO2,Oil,17211,COP
+col_tax,2021,CO2,Natural gas,17660,COP
+col_tax,2021,CO2,Oil,17660,COP
+col_tax,2022,CO2,Natural gas,18829,COP
+col_tax,2022,CO2,Oil,18829,COP
+col_tax,2023,CO2,Natural gas,23395,COP
+col_tax,2023,CO2,Oil,23395,COP
+col_tax,2024,CO2,Natural gas,25800,COP
+col_tax,2024,CO2,Oil,25800,COP
+dnk_tax,1992,CO2,Coal,100,DKK
+dnk_tax,1992,CO2,Natural gas,0,DKK
+dnk_tax,1992,CO2,Oil,100,DKK
+dnk_tax,1993,CO2,Coal,100,DKK
+dnk_tax,1993,CO2,Natural gas,0,DKK
+dnk_tax,1993,CO2,Oil,100,DKK
+dnk_tax,1994,CO2,Coal,100,DKK
+dnk_tax,1994,CO2,Natural gas,0,DKK
+dnk_tax,1994,CO2,Oil,100,DKK
+dnk_tax,1995,CO2,Coal,100,DKK
+dnk_tax,1995,CO2,Natural gas,0,DKK
+dnk_tax,1995,CO2,Oil,100,DKK
+dnk_tax,1996,CO2,Coal,100,DKK
+dnk_tax,1996,CO2,Natural gas,100,DKK
+dnk_tax,1996,CO2,Oil,100,DKK
+dnk_tax,1997,CO2,Coal,100,DKK
+dnk_tax,1997,CO2,Natural gas,100,DKK
+dnk_tax,1997,CO2,Oil,100,DKK
+dnk_tax,1998,CO2,Coal,100,DKK
+dnk_tax,1998,CO2,Natural gas,100,DKK
+dnk_tax,1998,CO2,Oil,100,DKK
+dnk_tax,1999,CO2,Coal,100,DKK
+dnk_tax,1999,CO2,Natural gas,100,DKK
+dnk_tax,1999,CO2,Oil,100,DKK
+dnk_tax,2000,CO2,Coal,100,DKK
+dnk_tax,2000,CO2,Natural gas,100,DKK
+dnk_tax,2000,CO2,Oil,100,DKK
+dnk_tax,2001,CO2,Coal,100,DKK
+dnk_tax,2001,CO2,Natural gas,100,DKK
+dnk_tax,2001,CO2,Oil,100,DKK
+dnk_tax,2002,CO2,Coal,100,DKK
+dnk_tax,2002,CO2,Natural gas,100,DKK
+dnk_tax,2002,CO2,Oil,100,DKK
+dnk_tax,2003,CO2,Coal,100,DKK
+dnk_tax,2003,CO2,Natural gas,100,DKK
+dnk_tax,2003,CO2,Oil,100,DKK
+dnk_tax,2004,CO2,Coal,100,DKK
+dnk_tax,2004,CO2,Natural gas,100,DKK
+dnk_tax,2004,CO2,Oil,100,DKK
+dnk_tax,2005,CO2,Coal,110,DKK
+dnk_tax,2005,CO2,Natural gas,110,DKK
+dnk_tax,2005,CO2,Oil,110,DKK
+dnk_tax,2006,CO2,Coal,110,DKK
+dnk_tax,2006,CO2,Natural gas,110,DKK
+dnk_tax,2006,CO2,Oil,110,DKK
+dnk_tax,2007,CO2,Coal,110,DKK
+dnk_tax,2007,CO2,Natural gas,110,DKK
+dnk_tax,2007,CO2,Oil,110,DKK
+dnk_tax,2008,CO2,Coal,112,DKK
+dnk_tax,2008,CO2,Natural gas,112,DKK
+dnk_tax,2008,CO2,Oil,112,DKK
+dnk_tax,2009,CO2,Coal,114,DKK
+dnk_tax,2009,CO2,Natural gas,114,DKK
+dnk_tax,2009,CO2,Oil,114,DKK
+dnk_tax,2010,CO2,Coal,185,DKK
+dnk_tax,2010,CO2,Natural gas,185,DKK
+dnk_tax,2010,CO2,Oil,185,DKK
+dnk_tax,2011,CO2,Coal,180.5,DKK
+dnk_tax,2011,CO2,Natural gas,180.5,DKK
+dnk_tax,2011,CO2,Oil,180.5,DKK
+dnk_tax,2012,CO2,Coal,183.5,DKK
+dnk_tax,2012,CO2,Natural gas,183.5,DKK
+dnk_tax,2012,CO2,Oil,183.5,DKK
+dnk_tax,2013,CO2,Coal,187,DKK
+dnk_tax,2013,CO2,Natural gas,187,DKK
+dnk_tax,2013,CO2,Oil,187,DKK
+dnk_tax,2014,CO2,Coal,190.5,DKK
+dnk_tax,2014,CO2,Natural gas,190.5,DKK
+dnk_tax,2014,CO2,Oil,190.5,DKK
+dnk_tax,2015,CO2,Coal,194,DKK
+dnk_tax,2015,CO2,Natural gas,194,DKK
+dnk_tax,2015,CO2,Oil,194,DKK
+dnk_tax,2016,CO2,Coal,170.75,DKK
+dnk_tax,2016,CO2,Natural gas,170.75,DKK
+dnk_tax,2016,CO2,Oil,170.75,DKK
+dnk_tax,2017,CO2,Coal,172,DKK
+dnk_tax,2017,CO2,Natural gas,172,DKK
+dnk_tax,2017,CO2,Oil,172,DKK
+dnk_tax,2018,CO2,Coal,173.2,DKK
+dnk_tax,2018,CO2,Natural gas,173.2,DKK
+dnk_tax,2018,CO2,Oil,173.2,DKK
+dnk_tax,2019,CO2,Coal,175.3,DKK
+dnk_tax,2019,CO2,Natural gas,175.3,DKK
+dnk_tax,2019,CO2,Oil,175.3,DKK
+dnk_tax,2020,CO2,Coal,177,DKK
+dnk_tax,2020,CO2,Natural gas,177,DKK
+dnk_tax,2020,CO2,Oil,177,DKK
+dnk_tax,2021,CO2,Coal,178.5,DKK
+dnk_tax,2021,CO2,Natural gas,178.5,DKK
+dnk_tax,2021,CO2,Oil,178.5,DKK
+dnk_tax,2022,CO2,Coal,179.2,DKK
+dnk_tax,2022,CO2,Natural gas,179.2,DKK
+dnk_tax,2022,CO2,Oil,179.2,DKK
+dnk_tax,2023,CO2,Coal,181.7,DKK
+dnk_tax,2023,CO2,Natural gas,181.7,DKK
+dnk_tax,2023,CO2,Oil,181.7,DKK
+dnk_tax,2024,CO2,Coal,195.7,DKK
+dnk_tax,2024,CO2,Natural gas,195.7,DKK
+dnk_tax,2024,CO2,Oil,195.7,DKK
+esp_tax,2014,F-GASES,All covered fuels and gases,20,EUR
+esp_tax,2015,F-GASES,All covered fuels and gases,20,EUR
+esp_tax,2016,F-GASES,All covered fuels and gases,20,EUR
+esp_tax,2017,F-GASES,All covered fuels and gases,20,EUR
+esp_tax,2018,F-GASES,All covered fuels and gases,15,EUR
+esp_tax,2019,F-GASES,All covered fuels and gases,15,EUR
+esp_tax,2020,F-GASES,All covered fuels and gases,15,EUR
+esp_tax,2021,F-GASES,All covered fuels and gases,15,EUR
+esp_tax,2022,F-GASES,All covered fuels and gases,15,EUR
+esp_tax,2023,F-GASES,All covered fuels and gases,15,EUR
+esp_tax,2024,F-GASES,All covered fuels and gases,15,EUR
+est_tax,2000,CO2,Coal,0.32,EUR
+est_tax,2000,CO2,Natural gas,0.32,EUR
+est_tax,2000,CO2,Oil,0.32,EUR
+est_tax,2001,CO2,Coal,0.32,EUR
+est_tax,2001,CO2,Natural gas,0.32,EUR
+est_tax,2001,CO2,Oil,0.32,EUR
+est_tax,2002,CO2,Coal,0.32,EUR
+est_tax,2002,CO2,Natural gas,0.32,EUR
+est_tax,2002,CO2,Oil,0.32,EUR
+est_tax,2003,CO2,Coal,0.32,EUR
+est_tax,2003,CO2,Natural gas,0.32,EUR
+est_tax,2003,CO2,Oil,0.32,EUR
+est_tax,2004,CO2,Coal,0.32,EUR
+est_tax,2004,CO2,Natural gas,0.32,EUR
+est_tax,2004,CO2,Oil,0.32,EUR
+est_tax,2005,CO2,Coal,0.72,EUR
+est_tax,2005,CO2,Natural gas,0.72,EUR
+est_tax,2005,CO2,Oil,0.72,EUR
+est_tax,2006,CO2,Coal,1,EUR
+est_tax,2006,CO2,Natural gas,1,EUR
+est_tax,2006,CO2,Oil,1,EUR
+est_tax,2007,CO2,Coal,1,EUR
+est_tax,2007,CO2,Natural gas,1,EUR
+est_tax,2007,CO2,Oil,1,EUR
+est_tax,2008,CO2,Coal,1.5,EUR
+est_tax,2008,CO2,Natural gas,1.5,EUR
+est_tax,2008,CO2,Oil,1.5,EUR
+est_tax,2009,CO2,Coal,2,EUR
+est_tax,2009,CO2,Natural gas,2,EUR
+est_tax,2009,CO2,Oil,2,EUR
+est_tax,2010,CO2,Coal,2,EUR
+est_tax,2010,CO2,Natural gas,2,EUR
+est_tax,2010,CO2,Oil,2,EUR
+est_tax,2011,CO2,Coal,2,EUR
+est_tax,2011,CO2,Natural gas,2,EUR
+est_tax,2011,CO2,Oil,2,EUR
+est_tax,2012,CO2,Coal,2,EUR
+est_tax,2012,CO2,Natural gas,2,EUR
+est_tax,2012,CO2,Oil,2,EUR
+est_tax,2013,CO2,Coal,2,EUR
+est_tax,2013,CO2,Natural gas,2,EUR
+est_tax,2013,CO2,Oil,2,EUR
+est_tax,2014,CO2,Coal,2,EUR
+est_tax,2014,CO2,Natural gas,2,EUR
+est_tax,2014,CO2,Oil,2,EUR
+est_tax,2015,CO2,Coal,2,EUR
+est_tax,2015,CO2,Natural gas,2,EUR
+est_tax,2015,CO2,Oil,2,EUR
+est_tax,2016,CO2,Coal,2,EUR
+est_tax,2016,CO2,Natural gas,2,EUR
+est_tax,2016,CO2,Oil,2,EUR
+est_tax,2017,CO2,Coal,2,EUR
+est_tax,2017,CO2,Natural gas,2,EUR
+est_tax,2017,CO2,Oil,2,EUR
+est_tax,2018,CO2,Coal,2,EUR
+est_tax,2018,CO2,Natural gas,2,EUR
+est_tax,2018,CO2,Oil,2,EUR
+est_tax,2019,CO2,Coal,2,EUR
+est_tax,2019,CO2,Natural gas,2,EUR
+est_tax,2019,CO2,Oil,2,EUR
+est_tax,2020,CO2,Coal,2,EUR
+est_tax,2020,CO2,Natural gas,2,EUR
+est_tax,2020,CO2,Oil,2,EUR
+est_tax,2021,CO2,Coal,2,EUR
+est_tax,2021,CO2,Natural gas,2,EUR
+est_tax,2021,CO2,Oil,2,EUR
+est_tax,2022,CO2,Coal,2,EUR
+est_tax,2022,CO2,Natural gas,2,EUR
+est_tax,2022,CO2,Oil,2,EUR
+est_tax,2023,CO2,Coal,2,EUR
+est_tax,2023,CO2,Natural gas,2,EUR
+est_tax,2023,CO2,Oil,2,EUR
+est_tax,2024,CO2,Coal,2,EUR
+est_tax,2024,CO2,Natural gas,2,EUR
+est_tax,2024,CO2,Oil,2,EUR
+fin_tax,1990,CO2,Coal,1.2,EUR
+fin_tax,1990,CO2,Natural gas,1.2,EUR
+fin_tax,1990,CO2,Oil,1.2,EUR
+fin_tax,1991,CO2,Coal,1.2,EUR
+fin_tax,1991,CO2,Natural gas,1.2,EUR
+fin_tax,1991,CO2,Oil,1.2,EUR
+fin_tax,1992,CO2,Coal,1.2,EUR
+fin_tax,1992,CO2,Natural gas,1.2,EUR
+fin_tax,1992,CO2,Oil,1.2,EUR
+fin_tax,1993,CO2,Coal,2.4,EUR
+fin_tax,1993,CO2,Natural gas,2.4,EUR
+fin_tax,1993,CO2,Oil,2.4,EUR
+fin_tax,1994,CO2,Coal,3.23,EUR
+fin_tax,1994,CO2,Natural gas,3.66,EUR
+fin_tax,1994,CO2,Oil,3.25,EUR
+fin_tax,1995,CO2,Coal,5.59,EUR
+fin_tax,1995,CO2,Natural gas,3.15,EUR
+fin_tax,1995,CO2,Oil,5.75,EUR
+fin_tax,1996,CO2,Coal,5.59,EUR
+fin_tax,1996,CO2,Natural gas,3.15,EUR
+fin_tax,1996,CO2,Oil,5.75,EUR
+fin_tax,1997,CO2,Coal,10.85,EUR
+fin_tax,1997,CO2,Natural gas,5.33,EUR
+fin_tax,1997,CO2,Oil,10.33,EUR
+fin_tax,1998,CO2,Coal,13.76,EUR
+fin_tax,1998,CO2,Natural gas,6.72,EUR
+fin_tax,1998,CO2,Oil,13.22,EUR
+fin_tax,1999,CO2,Coal,15.79,EUR
+fin_tax,1999,CO2,Natural gas,7.73,EUR
+fin_tax,1999,CO2,Oil,15,EUR
+fin_tax,2000,CO2,Coal,15.79,EUR
+fin_tax,2000,CO2,Natural gas,7.73,EUR
+fin_tax,2000,CO2,Oil,15,EUR
+fin_tax,2001,CO2,Coal,15.79,EUR
+fin_tax,2001,CO2,Natural gas,7.73,EUR
+fin_tax,2001,CO2,Oil,15,EUR
+fin_tax,2002,CO2,Coal,15.79,EUR
+fin_tax,2002,CO2,Natural gas,7.73,EUR
+fin_tax,2002,CO2,Oil,15,EUR
+fin_tax,2003,CO2,Coal,16.61,EUR
+fin_tax,2003,CO2,Natural gas,8.12,EUR
+fin_tax,2003,CO2,Oil,16,EUR
+fin_tax,2004,CO2,Coal,16.61,EUR
+fin_tax,2004,CO2,Natural gas,8.12,EUR
+fin_tax,2004,CO2,Oil,16,EUR
+fin_tax,2005,CO2,Coal,16.61,EUR
+fin_tax,2005,CO2,Natural gas,8.12,EUR
+fin_tax,2005,CO2,Oil,16,EUR
+fin_tax,2006,CO2,Coal,16.61,EUR
+fin_tax,2006,CO2,Natural gas,8.12,EUR
+fin_tax,2006,CO2,Oil,16,EUR
+fin_tax,2007,CO2,Coal,16.61,EUR
+fin_tax,2007,CO2,Natural gas,8.12,EUR
+fin_tax,2007,CO2,Oil,16,EUR
+fin_tax,2008,CO2,Coal,18.82,EUR
+fin_tax,2008,CO2,Natural gas,8.99,EUR
+fin_tax,2008,CO2,Oil,18,EUR
+fin_tax,2009,CO2,Coal,18.82,EUR
+fin_tax,2009,CO2,Natural gas,8.99,EUR
+fin_tax,2009,CO2,Oil,18,EUR
+fin_tax,2010,CO2,Coal,18.82,EUR
+fin_tax,2010,CO2,Natural gas,8.99,EUR
+fin_tax,2010,CO2,Oil,18,EUR
+fin_tax,2011,CO2,Coal,27.62,EUR
+fin_tax,2011,CO2,Natural gas,29.41,EUR
+fin_tax,2011,CO2,Oil,18,EUR
+fin_tax,2012,CO2,Coal,27.62,EUR
+fin_tax,2012,CO2,Natural gas,29.41,EUR
+fin_tax,2012,CO2,Oil,53,EUR
+fin_tax,2013,CO2,Coal,32.23,EUR
+fin_tax,2013,CO2,Natural gas,34.31,EUR
+fin_tax,2013,CO2,Oil,53,EUR
+fin_tax,2014,CO2,Coal,32.23,EUR
+fin_tax,2014,CO2,Natural gas,34.31,EUR
+fin_tax,2014,CO2,Oil,62.03,EUR
+fin_tax,2015,CO2,Coal,40.51,EUR
+fin_tax,2015,CO2,Natural gas,43.12,EUR
+fin_tax,2015,CO2,Oil,62.03,EUR
+fin_tax,2016,CO2,Coal,49.72,EUR
+fin_tax,2016,CO2,Natural gas,52.92,EUR
+fin_tax,2016,CO2,Oil,62.03,EUR
+fin_tax,2017,CO2,Coal,53.4,EUR
+fin_tax,2017,CO2,Natural gas,56.83,EUR
+fin_tax,2017,CO2,Oil,66.33,EUR
+fin_tax,2018,CO2,Coal,57.08,EUR
+fin_tax,2018,CO2,Natural gas,60.79,EUR
+fin_tax,2018,CO2,Oil,66.33,EUR
+fin_tax,2019,CO2,Coal,77,EUR
+fin_tax,2019,CO2,Natural gas,77,EUR
+fin_tax,2019,CO2,Oil,77,EUR
+fin_tax,2020,CO2,Coal,77,EUR
+fin_tax,2020,CO2,Natural gas,77,EUR
+fin_tax,2020,CO2,Oil,77,EUR
+fin_tax,2021,CO2,Coal,77,EUR
+fin_tax,2021,CO2,Natural gas,77,EUR
+fin_tax,2021,CO2,Oil,77,EUR
+fin_tax,2022,CO2,Coal,77,EUR
+fin_tax,2022,CO2,Natural gas,77,EUR
+fin_tax,2022,CO2,Oil,77,EUR
+fin_tax,2023,CO2,Coal,77,EUR
+fin_tax,2023,CO2,Natural gas,77,EUR
+fin_tax,2023,CO2,Oil,77,EUR
+fin_tax,2024,CO2,Coal,93.02,EUR
+fin_tax,2024,CO2,Natural gas,93.02,EUR
+fin_tax,2024,CO2,Oil,93.02,EUR
+fra_tax,2014,CO2,Coal,7,EUR
+fra_tax,2014,CO2,Natural gas,7,EUR
+fra_tax,2014,CO2,Oil,7,EUR
+fra_tax,2015,CO2,Coal,14.5,EUR
+fra_tax,2015,CO2,Natural gas,14.5,EUR
+fra_tax,2015,CO2,Oil,14.5,EUR
+fra_tax,2016,CO2,Coal,22,EUR
+fra_tax,2016,CO2,Natural gas,22,EUR
+fra_tax,2016,CO2,Oil,22,EUR
+fra_tax,2017,CO2,Coal,30.5,EUR
+fra_tax,2017,CO2,Natural gas,30.5,EUR
+fra_tax,2017,CO2,Oil,30.5,EUR
+fra_tax,2018,CO2,Coal,44.6,EUR
+fra_tax,2018,CO2,Natural gas,44.6,EUR
+fra_tax,2018,CO2,Oil,44.6,EUR
+fra_tax,2019,CO2,Coal,44.6,EUR
+fra_tax,2019,CO2,Natural gas,44.6,EUR
+fra_tax,2019,CO2,Oil,44.6,EUR
+fra_tax,2020,CO2,Coal,44.6,EUR
+fra_tax,2020,CO2,Natural gas,44.6,EUR
+fra_tax,2020,CO2,Oil,44.6,EUR
+fra_tax,2021,CO2,Coal,44.6,EUR
+fra_tax,2021,CO2,Natural gas,44.6,EUR
+fra_tax,2021,CO2,Oil,44.6,EUR
+fra_tax,2022,CO2,Coal,44.6,EUR
+fra_tax,2022,CO2,Natural gas,44.6,EUR
+fra_tax,2022,CO2,Oil,44.6,EUR
+fra_tax,2023,CO2,Coal,44.6,EUR
+fra_tax,2023,CO2,Natural gas,44.6,EUR
+fra_tax,2023,CO2,Oil,44.6,EUR
+fra_tax,2024,CO2,Coal,44.6,EUR
+fra_tax,2024,CO2,Natural gas,44.6,EUR
+fra_tax,2024,CO2,Oil,44.6,EUR
+gbr_tax,2013,CO2,Coal,4.94,GBP
+gbr_tax,2013,CO2,Natural gas,4.94,GBP
+gbr_tax,2013,CO2,Oil,4.94,GBP
+gbr_tax,2014,CO2,Coal,8.4,GBP
+gbr_tax,2014,CO2,Natural gas,8.4,GBP
+gbr_tax,2014,CO2,Oil,8.4,GBP
+gbr_tax,2015,CO2,Coal,15.95,GBP
+gbr_tax,2015,CO2,Natural gas,15.95,GBP
+gbr_tax,2015,CO2,Oil,15.95,GBP
+gbr_tax,2016,CO2,Coal,18.02,GBP
+gbr_tax,2016,CO2,Natural gas,18.02,GBP
+gbr_tax,2016,CO2,Oil,18.02,GBP
+gbr_tax,2017,CO2,Coal,18,GBP
+gbr_tax,2017,CO2,Natural gas,18,GBP
+gbr_tax,2017,CO2,Oil,18,GBP
+gbr_tax,2018,CO2,Coal,18,GBP
+gbr_tax,2018,CO2,Natural gas,18,GBP
+gbr_tax,2018,CO2,Oil,18,GBP
+gbr_tax,2019,CO2,Coal,18,GBP
+gbr_tax,2019,CO2,Natural gas,18,GBP
+gbr_tax,2019,CO2,Oil,18,GBP
+gbr_tax,2020,CO2,Coal,18,GBP
+gbr_tax,2020,CO2,Natural gas,18,GBP
+gbr_tax,2020,CO2,Oil,18,GBP
+gbr_tax,2021,CO2,Coal,18,GBP
+gbr_tax,2021,CO2,Natural gas,18,GBP
+gbr_tax,2021,CO2,Oil,18,GBP
+gbr_tax,2022,CO2,Coal,18,GBP
+gbr_tax,2022,CO2,Natural gas,18,GBP
+gbr_tax,2022,CO2,Oil,18,GBP
+gbr_tax,2023,CO2,Coal,18,GBP
+gbr_tax,2023,CO2,Natural gas,18,GBP
+gbr_tax,2023,CO2,Oil,18,GBP
+gbr_tax,2024,CO2,Coal,18,GBP
+gbr_tax,2024,CO2,Natural gas,18,GBP
+gbr_tax,2024,CO2,Oil,18,GBP
+hun_tax,2024,CO2,Coal,106,HUF
+hun_tax,2024,CO2,Natural gas,106,HUF
+hun_tax,2024,CO2,Oil,106,HUF
+irl_tax,2010,CO2,Natural gas,15,EUR
+irl_tax,2010,CO2,Oil,15,EUR
+irl_tax,2011,CO2,Natural gas,15,EUR
+irl_tax,2011,CO2,Oil,15,EUR
+irl_tax,2012,CO2,Natural gas,20,EUR
+irl_tax,2012,CO2,Oil,15,EUR
+irl_tax,2013,CO2,Coal,10,EUR
+irl_tax,2013,CO2,Natural gas,20,EUR
+irl_tax,2013,CO2,Oil,20,EUR
+irl_tax,2014,CO2,Coal,16.66,EUR
+irl_tax,2014,CO2,Natural gas,20,EUR
+irl_tax,2014,CO2,Oil,20,EUR
+irl_tax,2015,CO2,Coal,20,EUR
+irl_tax,2015,CO2,Natural gas,20,EUR
+irl_tax,2015,CO2,Oil,20,EUR
+irl_tax,2016,CO2,Coal,20,EUR
+irl_tax,2016,CO2,Natural gas,20,EUR
+irl_tax,2016,CO2,Oil,20,EUR
+irl_tax,2017,CO2,Coal,20,EUR
+irl_tax,2017,CO2,Natural gas,20,EUR
+irl_tax,2017,CO2,Oil,20,EUR
+irl_tax,2018,CO2,Coal,20,EUR
+irl_tax,2018,CO2,Natural gas,20,EUR
+irl_tax,2018,CO2,Oil,20,EUR
+irl_tax,2019,CO2,Coal,20,EUR
+irl_tax,2019,CO2,Natural gas,20,EUR
+irl_tax,2019,CO2,Oil,20,EUR
+irl_tax,2020,CO2,Coal,24,EUR
+irl_tax,2020,CO2,Natural gas,24,EUR
+irl_tax,2020,CO2,Oil,24,EUR
+irl_tax,2021,CO2,Coal,31,EUR
+irl_tax,2021,CO2,Natural gas,31,EUR
+irl_tax,2021,CO2,Oil,31,EUR
+irl_tax,2022,CO2,Coal,41,EUR
+irl_tax,2022,CO2,Natural gas,41,EUR
+irl_tax,2022,CO2,Oil,41,EUR
+irl_tax,2023,CO2,Coal,48.5,EUR
+irl_tax,2023,CO2,Natural gas,48.5,EUR
+irl_tax,2023,CO2,Oil,48.5,EUR
+irl_tax,2024,CO2,Coal,56,EUR
+irl_tax,2024,CO2,Natural gas,56,EUR
+irl_tax,2024,CO2,Oil,56,EUR
+isl_tax,2010,CO2,Oil,737,ISK
+isl_tax,2011,CO2,Oil,1970,ISK
+isl_tax,2012,CO2,Oil,1508,ISK
+isl_tax,2013,CO2,Natural gas,775,ISK
+isl_tax,2013,CO2,Oil,775,ISK
+isl_tax,2014,CO2,Natural gas,1120,ISK
+isl_tax,2014,CO2,Oil,1120,ISK
+isl_tax,2015,CO2,Natural gas,1081,ISK
+isl_tax,2015,CO2,Oil,1081,ISK
+isl_tax,2016,CO2,Natural gas,1190,ISK
+isl_tax,2016,CO2,Oil,1190,ISK
+isl_tax,2017,CO2,Natural gas,1237,ISK
+isl_tax,2017,CO2,Oil,1237,ISK
+isl_tax,2018,CO2,Natural gas,3500,ISK
+isl_tax,2018,CO2,Oil,3500,ISK
+isl_tax,2019,CO2,Natural gas,3850,ISK
+isl_tax,2019,CO2,Oil,3850,ISK
+isl_tax,2020,CO2,Natural gas,4235,ISK
+isl_tax,2020,CO2,Oil,4235,ISK
+isl_tax,2020,F-GASES,All covered fuels and gases,1250,ISK
+isl_tax,2021,CO2,Natural gas,4466.59,ISK
+isl_tax,2021,CO2,Oil,4466.59,ISK
+isl_tax,2021,F-GASES,All covered fuels and gases,2500,ISK
+isl_tax,2022,CO2,Natural gas,4575.53,ISK
+isl_tax,2022,CO2,Oil,4575.53,ISK
+isl_tax,2022,F-GASES,All covered fuels and gases,2500,ISK
+isl_tax,2023,CO2,Natural gas,4924.14,ISK
+isl_tax,2023,CO2,Oil,4924.14,ISK
+isl_tax,2024,CO2,Natural gas,5098,ISK
+isl_tax,2024,CO2,Oil,5098,ISK
+jpn_tax,2012,CO2,Coal,96.3,JPY
+jpn_tax,2012,CO2,Natural gas,96.3,JPY
+jpn_tax,2012,CO2,Oil,96.3,JPY
+jpn_tax,2013,CO2,Coal,96.3,JPY
+jpn_tax,2013,CO2,Natural gas,96.3,JPY
+jpn_tax,2013,CO2,Oil,96.3,JPY
+jpn_tax,2014,CO2,Coal,192,JPY
+jpn_tax,2014,CO2,Natural gas,192,JPY
+jpn_tax,2014,CO2,Oil,192,JPY
+jpn_tax,2015,CO2,Coal,192,JPY
+jpn_tax,2015,CO2,Natural gas,192,JPY
+jpn_tax,2015,CO2,Oil,192,JPY
+jpn_tax,2016,CO2,Coal,289,JPY
+jpn_tax,2016,CO2,Natural gas,289,JPY
+jpn_tax,2016,CO2,Oil,289,JPY
+jpn_tax,2017,CO2,Coal,289,JPY
+jpn_tax,2017,CO2,Natural gas,289,JPY
+jpn_tax,2017,CO2,Oil,289,JPY
+jpn_tax,2018,CO2,Coal,289,JPY
+jpn_tax,2018,CO2,Natural gas,289,JPY
+jpn_tax,2018,CO2,Oil,289,JPY
+jpn_tax,2019,CO2,Coal,289,JPY
+jpn_tax,2019,CO2,Natural gas,289,JPY
+jpn_tax,2019,CO2,Oil,289,JPY
+jpn_tax,2020,CO2,Coal,289,JPY
+jpn_tax,2020,CO2,Natural gas,289,JPY
+jpn_tax,2020,CO2,Oil,289,JPY
+jpn_tax,2021,CO2,Coal,289,JPY
+jpn_tax,2021,CO2,Natural gas,289,JPY
+jpn_tax,2021,CO2,Oil,289,JPY
+jpn_tax,2022,CO2,Coal,289,JPY
+jpn_tax,2022,CO2,Natural gas,289,JPY
+jpn_tax,2022,CO2,Oil,289,JPY
+jpn_tax,2023,CO2,Coal,289,JPY
+jpn_tax,2023,CO2,Natural gas,289,JPY
+jpn_tax,2023,CO2,Oil,289,JPY
+jpn_tax,2024,CO2,Coal,289,JPY
+jpn_tax,2024,CO2,Natural gas,289,JPY
+jpn_tax,2024,CO2,Oil,289,JPY
+lie_tax,2008,CO2,Coal,12,CHF
+lie_tax,2008,CO2,Natural gas,12,CHF
+lie_tax,2008,CO2,Oil,12,CHF
+lie_tax,2009,CO2,Coal,12,CHF
+lie_tax,2009,CO2,Natural gas,12,CHF
+lie_tax,2009,CO2,Oil,12,CHF
+lie_tax,2010,CO2,Coal,36,CHF
+lie_tax,2010,CO2,Natural gas,36,CHF
+lie_tax,2010,CO2,Oil,36,CHF
+lie_tax,2011,CO2,Coal,36,CHF
+lie_tax,2011,CO2,Natural gas,36,CHF
+lie_tax,2011,CO2,Oil,36,CHF
+lie_tax,2012,CO2,Coal,36,CHF
+lie_tax,2012,CO2,Natural gas,36,CHF
+lie_tax,2012,CO2,Oil,36,CHF
+lie_tax,2013,CO2,Coal,36,CHF
+lie_tax,2013,CO2,Natural gas,36,CHF
+lie_tax,2013,CO2,Oil,36,CHF
+lie_tax,2014,CO2,Coal,60,CHF
+lie_tax,2014,CO2,Natural gas,60,CHF
+lie_tax,2014,CO2,Oil,60,CHF
+lie_tax,2015,CO2,Coal,60,CHF
+lie_tax,2015,CO2,Natural gas,60,CHF
+lie_tax,2015,CO2,Oil,60,CHF
+lie_tax,2016,CO2,Coal,84,CHF
+lie_tax,2016,CO2,Natural gas,84,CHF
+lie_tax,2016,CO2,Oil,84,CHF
+lie_tax,2017,CO2,Coal,84,CHF
+lie_tax,2017,CO2,Natural gas,84,CHF
+lie_tax,2017,CO2,Oil,84,CHF
+lie_tax,2018,CO2,Coal,96,CHF
+lie_tax,2018,CO2,Natural gas,96,CHF
+lie_tax,2018,CO2,Oil,96,CHF
+lie_tax,2019,CO2,Coal,96,CHF
+lie_tax,2019,CO2,Natural gas,96,CHF
+lie_tax,2019,CO2,Oil,96,CHF
+lie_tax,2020,CO2,Coal,96,CHF
+lie_tax,2020,CO2,Natural gas,96,CHF
+lie_tax,2020,CO2,Oil,96,CHF
+lie_tax,2021,CO2,Coal,96,CHF
+lie_tax,2021,CO2,Natural gas,96,CHF
+lie_tax,2021,CO2,Oil,96,CHF
+lie_tax,2022,CO2,Coal,120,CHF
+lie_tax,2022,CO2,Natural gas,120,CHF
+lie_tax,2022,CO2,Oil,120,CHF
+lie_tax,2023,CO2,Coal,120,CHF
+lie_tax,2023,CO2,Natural gas,120,CHF
+lie_tax,2023,CO2,Oil,120,CHF
+lie_tax,2024,CO2,Coal,120,CHF
+lie_tax,2024,CO2,Natural gas,120,CHF
+lie_tax,2024,CO2,Oil,120,CHF
+lux_tax,2021,CO2,Coal,0,EUR
+lux_tax,2021,CO2,Natural gas,20,EUR
+lux_tax,2021,CO2,Oil,20,EUR
+lux_tax,2022,CO2,Coal,0,EUR
+lux_tax,2022,CO2,Natural gas,25,EUR
+lux_tax,2022,CO2,Oil,25,EUR
+lux_tax,2023,CO2,Coal,30,EUR
+lux_tax,2023,CO2,Natural gas,30,EUR
+lux_tax,2023,CO2,Oil,30,EUR
+lux_tax,2024,CO2,Coal,30,EUR
+lux_tax,2024,CO2,Natural gas,30,EUR
+lux_tax,2024,CO2,Oil,30,EUR
+lva_tax,2006,CO2,Coal,0.14,EUR
+lva_tax,2006,CO2,Natural gas,0.14,EUR
+lva_tax,2006,CO2,Oil,0.14,EUR
+lva_tax,2007,CO2,Coal,0.14,EUR
+lva_tax,2007,CO2,Natural gas,0.14,EUR
+lva_tax,2007,CO2,Oil,0.14,EUR
+lva_tax,2008,CO2,Coal,0.28,EUR
+lva_tax,2008,CO2,Natural gas,0.28,EUR
+lva_tax,2008,CO2,Oil,0.28,EUR
+lva_tax,2009,CO2,Coal,0.42,EUR
+lva_tax,2009,CO2,Natural gas,0.42,EUR
+lva_tax,2009,CO2,Oil,0.42,EUR
+lva_tax,2010,CO2,Coal,0.64,EUR
+lva_tax,2010,CO2,Natural gas,0.64,EUR
+lva_tax,2010,CO2,Oil,0.64,EUR
+lva_tax,2011,CO2,Coal,1.1,EUR
+lva_tax,2011,CO2,Natural gas,1.1,EUR
+lva_tax,2011,CO2,Oil,1.1,EUR
+lva_tax,2012,CO2,Coal,1.89,EUR
+lva_tax,2012,CO2,Natural gas,1.89,EUR
+lva_tax,2012,CO2,Oil,1.89,EUR
+lva_tax,2013,CO2,Coal,2.85,EUR
+lva_tax,2013,CO2,Natural gas,2.85,EUR
+lva_tax,2013,CO2,Oil,2.85,EUR
+lva_tax,2014,CO2,Coal,2.85,EUR
+lva_tax,2014,CO2,Natural gas,2.85,EUR
+lva_tax,2014,CO2,Oil,2.85,EUR
+lva_tax,2015,CO2,Coal,2.85,EUR
+lva_tax,2015,CO2,Natural gas,2.85,EUR
+lva_tax,2015,CO2,Oil,2.85,EUR
+lva_tax,2016,CO2,Coal,3.5,EUR
+lva_tax,2016,CO2,Natural gas,3.5,EUR
+lva_tax,2016,CO2,Oil,3.5,EUR
+lva_tax,2017,CO2,Coal,4.5,EUR
+lva_tax,2017,CO2,Natural gas,4.5,EUR
+lva_tax,2017,CO2,Oil,4.5,EUR
+lva_tax,2018,CO2,Coal,4.5,EUR
+lva_tax,2018,CO2,Natural gas,4.5,EUR
+lva_tax,2018,CO2,Oil,4.5,EUR
+lva_tax,2019,CO2,Coal,4.5,EUR
+lva_tax,2019,CO2,Natural gas,4.5,EUR
+lva_tax,2019,CO2,Oil,4.5,EUR
+lva_tax,2020,CO2,Coal,9,EUR
+lva_tax,2020,CO2,Natural gas,9,EUR
+lva_tax,2020,CO2,Oil,9,EUR
+lva_tax,2021,CO2,Coal,12,EUR
+lva_tax,2021,CO2,Natural gas,12,EUR
+lva_tax,2021,CO2,Oil,12,EUR
+lva_tax,2022,CO2,Coal,15,EUR
+lva_tax,2022,CO2,Natural gas,15,EUR
+lva_tax,2022,CO2,Oil,15,EUR
+lva_tax,2023,CO2,Coal,15,EUR
+lva_tax,2023,CO2,Natural gas,15,EUR
+lva_tax,2023,CO2,Oil,15,EUR
+lva_tax,2024,CO2,Coal,15,EUR
+lva_tax,2024,CO2,Natural gas,15,EUR
+lva_tax,2024,CO2,Oil,15,EUR
+mex_bc_tax,2020,CO2,Coal,170,MXN
+mex_bc_tax,2020,CO2,Natural gas,170,MXN
+mex_bc_tax,2020,CO2,Oil,170,MXN
+mex_bc_tax,2021,CO2,Coal,170,MXN
+mex_bc_tax,2021,CO2,Natural gas,170,MXN
+mex_bc_tax,2021,CO2,Oil,170,MXN
+mex_bc_tax,2022,CO2,Coal,170,MXN
+mex_bc_tax,2022,CO2,Natural gas,170,MXN
+mex_bc_tax,2022,CO2,Oil,170,MXN
+mex_dg_tax,2024,CH4,Natural gas,179,MXN
+mex_dg_tax,2024,CH4,Oil,179,MXN
+mex_dg_tax,2024,CO2,Coal,179,MXN
+mex_dg_tax,2024,CO2,Natural gas,179,MXN
+mex_dg_tax,2024,CO2,Oil,179,MXN
+mex_dg_tax,2024,N2O,Coal,179,MXN
+mex_dg_tax,2024,N2O,Natural gas,179,MXN
+mex_dg_tax,2024,N2O,Oil,179,MXN
+mex_gj_tax,2023,CH4,Coal,0,MXN
+mex_gj_tax,2023,CH4,Natural gas,0,MXN
+mex_gj_tax,2023,CH4,Oil,0,MXN
+mex_gj_tax,2023,CO2,Coal,0,MXN
+mex_gj_tax,2023,CO2,Natural gas,0,MXN
+mex_gj_tax,2023,CO2,Oil,0,MXN
+mex_gj_tax,2023,F-gases,All covered fuels and gases,0,MXN
+mex_gj_tax,2023,N2O,Coal,0,MXN
+mex_gj_tax,2023,N2O,Natural gas,0,MXN
+mex_gj_tax,2023,N2O,Oil,0,MXN
+mex_gj_tax,2023,SF6,All covered fuels and gases,0,MXN
+mex_gj_tax,2024,CH4,Coal,45,MXN
+mex_gj_tax,2024,CH4,Natural gas,45,MXN
+mex_gj_tax,2024,CH4,Oil,45,MXN
+mex_gj_tax,2024,CO2,Coal,45,MXN
+mex_gj_tax,2024,CO2,Natural gas,45,MXN
+mex_gj_tax,2024,CO2,Oil,45,MXN
+mex_gj_tax,2024,F-gases,All covered fuels and gases,45,MXN
+mex_gj_tax,2024,N2O,Coal,45,MXN
+mex_gj_tax,2024,N2O,Natural gas,45,MXN
+mex_gj_tax,2024,N2O,Oil,45,MXN
+mex_gj_tax,2024,SF6,All covered fuels and gases,45,MXN
+mex_qe_tax,2023,CH4,All covered fuels and gases,580.94,MXN
+mex_qe_tax,2023,CO2,Coal,580.94,MXN
+mex_qe_tax,2023,CO2,Natural gas,580.94,MXN
+mex_qe_tax,2023,CO2,Oil,580.94,MXN
+mex_qe_tax,2023,HFCs,All covered fuels and gases,580.94,MXN
+mex_qe_tax,2023,N2O,All covered fuels and gases,580.94,MXN
+mex_qe_tax,2023,PFCs,All covered fuels and gases,580.94,MXN
+mex_qe_tax,2023,SF6,All covered fuels and gases,580.94,MXN
+mex_qe_tax,2024,CH4,All covered fuels and gases,607.99,MXN
+mex_qe_tax,2024,CO2,Coal,607.99,MXN
+mex_qe_tax,2024,CO2,Natural gas,607.99,MXN
+mex_qe_tax,2024,CO2,Oil,607.99,MXN
+mex_qe_tax,2024,HFCs,All covered fuels and gases,607.99,MXN
+mex_qe_tax,2024,N2O,All covered fuels and gases,607.99,MXN
+mex_qe_tax,2024,PFCs,All covered fuels and gases,607.99,MXN
+mex_qe_tax,2024,SF6,All covered fuels and gases,607.99,MXN
+mex_sm_tax,2022,CH4,Coal,43,MXN
+mex_sm_tax,2022,CH4,Natural gas,43,MXN
+mex_sm_tax,2022,CH4,Oil,43,MXN
+mex_sm_tax,2022,CO2,Coal,43,MXN
+mex_sm_tax,2022,CO2,Natural gas,43,MXN
+mex_sm_tax,2022,CO2,Oil,43,MXN
+mex_sm_tax,2022,N2O,Coal,43,MXN
+mex_sm_tax,2022,N2O,Natural gas,43,MXN
+mex_sm_tax,2022,N2O,Oil,43,MXN
+mex_sm_tax,2023,CH4,Coal,43,MXN
+mex_sm_tax,2023,CH4,Natural gas,43,MXN
+mex_sm_tax,2023,CH4,Oil,43,MXN
+mex_sm_tax,2023,CO2,Coal,43,MXN
+mex_sm_tax,2023,CO2,Natural gas,43,MXN
+mex_sm_tax,2023,CO2,Oil,43,MXN
+mex_sm_tax,2023,N2O,Coal,43,MXN
+mex_sm_tax,2023,N2O,Natural gas,43,MXN
+mex_sm_tax,2023,N2O,Oil,43,MXN
+mex_sm_tax,2024,CH4,Coal,58,MXN
+mex_sm_tax,2024,CH4,Natural gas,58,MXN
+mex_sm_tax,2024,CH4,Oil,58,MXN
+mex_sm_tax,2024,CO2,Coal,58,MXN
+mex_sm_tax,2024,CO2,Natural gas,58,MXN
+mex_sm_tax,2024,CO2,Oil,58,MXN
+mex_sm_tax,2024,N2O,Coal,58,MXN
+mex_sm_tax,2024,N2O,Natural gas,58,MXN
+mex_sm_tax,2024,N2O,Oil,58,MXN
+mex_tax,2014,CO2,Coal,10.43,MXN
+mex_tax,2014,CO2,Natural gas,0,MXN
+mex_tax,2014,CO2,Oil,47.04,MXN
+mex_tax,2015,CO2,Coal,10.86,MXN
+mex_tax,2015,CO2,Natural gas,0,MXN
+mex_tax,2015,CO2,Oil,48.98,MXN
+mex_tax,2016,CO2,Coal,10.86,MXN
+mex_tax,2016,CO2,Natural gas,0,MXN
+mex_tax,2016,CO2,Oil,48.98,MXN
+mex_tax,2017,CO2,Coal,11.47,MXN
+mex_tax,2017,CO2,Natural gas,0,MXN
+mex_tax,2017,CO2,Oil,51.71,MXN
+mex_tax,2018,CO2,Coal,12.23,MXN
+mex_tax,2018,CO2,Natural gas,0,MXN
+mex_tax,2018,CO2,Oil,55.15,MXN
+mex_tax,2019,CO2,Coal,12.81,MXN
+mex_tax,2019,CO2,Natural gas,0,MXN
+mex_tax,2019,CO2,Oil,57.76,MXN
+mex_tax,2020,CO2,Coal,13.19,MXN
+mex_tax,2020,CO2,Natural gas,0,MXN
+mex_tax,2020,CO2,Oil,59.48,MXN
+mex_tax,2021,CO2,Coal,13.62,MXN
+mex_tax,2021,CO2,Natural gas,0,MXN
+mex_tax,2021,CO2,Oil,61.46,MXN
+mex_tax,2022,CO2,Coal,8,MXN
+mex_tax,2022,CO2,Natural gas,0,MXN
+mex_tax,2022,CO2,Oil,74,MXN
+mex_tm_tax,2021,CH4,All covered fuels and gases,250,MXN
+mex_tm_tax,2021,CO2,Coal,250,MXN
+mex_tm_tax,2021,CO2,Natural gas,250,MXN
+mex_tm_tax,2021,CO2,Oil,250,MXN
+mex_tm_tax,2021,HFCs,All covered fuels and gases,250,MXN
+mex_tm_tax,2021,N2O,All covered fuels and gases,250,MXN
+mex_tm_tax,2021,PFCs,All covered fuels and gases,250,MXN
+mex_tm_tax,2021,SF6,All covered fuels and gases,250,MXN
+mex_tm_tax,2022,CH4,All covered fuels and gases,289,MXN
+mex_tm_tax,2022,CO2,Coal,289,MXN
+mex_tm_tax,2022,CO2,Natural gas,289,MXN
+mex_tm_tax,2022,CO2,Oil,289,MXN
+mex_tm_tax,2022,HFCs,All covered fuels and gases,289,MXN
+mex_tm_tax,2022,N2O,All covered fuels and gases,289,MXN
+mex_tm_tax,2022,PFCs,All covered fuels and gases,289,MXN
+mex_tm_tax,2022,SF6,All covered fuels and gases,289,MXN
+mex_yu_tax,2022,CH4,Coal,259.79,MXN
+mex_yu_tax,2022,CH4,Natural gas,259.79,MXN
+mex_yu_tax,2022,CH4,Oil,259.79,MXN
+mex_yu_tax,2022,CO2,Coal,259.79,MXN
+mex_yu_tax,2022,CO2,Natural gas,259.79,MXN
+mex_yu_tax,2022,CO2,Oil,259.79,MXN
+mex_yu_tax,2022,N2O,Coal,259.79,MXN
+mex_yu_tax,2022,N2O,Natural gas,259.79,MXN
+mex_yu_tax,2022,N2O,Oil,259.79,MXN
+mex_yu_tax,2023,CH4,Coal,280.1,MXN
+mex_yu_tax,2023,CH4,Natural gas,280.1,MXN
+mex_yu_tax,2023,CH4,Oil,280.1,MXN
+mex_yu_tax,2023,CO2,Coal,280.1,MXN
+mex_yu_tax,2023,CO2,Natural gas,280.1,MXN
+mex_yu_tax,2023,CO2,Oil,280.1,MXN
+mex_yu_tax,2023,N2O,Coal,280.1,MXN
+mex_yu_tax,2023,N2O,Natural gas,280.1,MXN
+mex_yu_tax,2023,N2O,Oil,280.1,MXN
+mex_yu_tax,2024,CH4,Coal,293.14,MXN
+mex_yu_tax,2024,CH4,Natural gas,293.14,MXN
+mex_yu_tax,2024,CH4,Oil,293.14,MXN
+mex_yu_tax,2024,CO2,Coal,293.14,MXN
+mex_yu_tax,2024,CO2,Natural gas,293.14,MXN
+mex_yu_tax,2024,CO2,Oil,293.14,MXN
+mex_yu_tax,2024,N2O,Coal,293.14,MXN
+mex_yu_tax,2024,N2O,Natural gas,293.14,MXN
+mex_yu_tax,2024,N2O,Oil,293.14,MXN
+mex_za_tax,2017,CH4,All covered fuels and gases,250,MXN
+mex_za_tax,2017,CO2,Coal,250,MXN
+mex_za_tax,2017,CO2,Natural gas,250,MXN
+mex_za_tax,2017,CO2,Oil,250,MXN
+mex_za_tax,2017,F-GASES,All covered fuels and gases,250,MXN
+mex_za_tax,2017,N2O,All covered fuels and gases,250,MXN
+mex_za_tax,2018,CH4,All covered fuels and gases,250,MXN
+mex_za_tax,2018,CO2,Coal,250,MXN
+mex_za_tax,2018,CO2,Natural gas,250,MXN
+mex_za_tax,2018,CO2,Oil,250,MXN
+mex_za_tax,2018,F-GASES,All covered fuels and gases,250,MXN
+mex_za_tax,2018,N2O,All covered fuels and gases,250,MXN
+mex_za_tax,2019,CH4,All covered fuels and gases,250,MXN
+mex_za_tax,2019,CO2,Coal,250,MXN
+mex_za_tax,2019,CO2,Natural gas,250,MXN
+mex_za_tax,2019,CO2,Oil,250,MXN
+mex_za_tax,2019,F-GASES,All covered fuels and gases,250,MXN
+mex_za_tax,2019,N2O,All covered fuels and gases,250,MXN
+mex_za_tax,2020,CH4,All covered fuels and gases,250,MXN
+mex_za_tax,2020,CO2,Coal,250,MXN
+mex_za_tax,2020,CO2,Natural gas,250,MXN
+mex_za_tax,2020,CO2,Oil,250,MXN
+mex_za_tax,2020,F-GASES,All covered fuels and gases,250,MXN
+mex_za_tax,2020,N2O,All covered fuels and gases,250,MXN
+mex_za_tax,2021,CH4,All covered fuels and gases,250,MXN
+mex_za_tax,2021,CO2,Coal,250,MXN
+mex_za_tax,2021,CO2,Natural gas,250,MXN
+mex_za_tax,2021,CO2,Oil,250,MXN
+mex_za_tax,2022,CH4,All covered fuels and gases,250,MXN
+mex_za_tax,2022,CO2,Coal,250,MXN
+mex_za_tax,2022,CO2,Natural gas,250,MXN
+mex_za_tax,2022,CO2,Oil,250,MXN
+mex_za_tax,2022,F-GASES,All covered fuels and gases,250,MXN
+mex_za_tax,2022,N2O,All covered fuels and gases,250,MXN
+mex_za_tax,2023,CH4,All covered fuels and gases,250,MXN
+mex_za_tax,2023,CO2,Coal,250,MXN
+mex_za_tax,2023,CO2,Natural gas,250,MXN
+mex_za_tax,2023,CO2,Oil,250,MXN
+mex_za_tax,2023,F-GASES,All covered fuels and gases,250,MXN
+mex_za_tax,2023,N2O,All covered fuels and gases,250,MXN
+mex_za_tax,2024,CH4,All covered fuels and gases,250,MXN
+mex_za_tax,2024,CO2,Coal,250,MXN
+mex_za_tax,2024,CO2,Natural gas,250,MXN
+mex_za_tax,2024,CO2,Oil,250,MXN
+mex_za_tax,2024,F-GASES,All covered fuels and gases,250,MXN
+mex_za_tax,2024,N2O,All covered fuels and gases,250,MXN
+nld_tax,2021,CO2,Coal,3.75,EUR
+nld_tax,2021,CO2,Natural gas,3.75,EUR
+nld_tax,2021,CO2,Oil,3.75,EUR
+nld_tax,2021,N2O,Coal,3.75,EUR
+nld_tax,2021,N2O,Natural gas,3.75,EUR
+nld_tax,2021,N2O,Oil,3.75,EUR
+nld_tax_II,2022,CO2,Coal,0,EUR
+nld_tax_II,2022,CO2,Natural gas,0,EUR
+nld_tax_II,2022,CO2,Oil,0,EUR
+nor_tax_I,1991,CO2,Coal,0,NOK
+nor_tax_I,1991,CO2,Natural gas,0,NOK
+nor_tax_I,1991,CO2,Oil,300,NOK
+nor_tax_I,1992,CO2,Coal,0,NOK
+nor_tax_I,1992,CO2,Natural gas,0,NOK
+nor_tax_I,1992,CO2,Oil,400,NOK
+nor_tax_I,1993,CO2,Coal,149.93,NOK
+nor_tax_I,1993,CO2,Natural gas,0,NOK
+nor_tax_I,1993,CO2,Oil,400,NOK
+nor_tax_I,1994,CO2,Coal,153.67,NOK
+nor_tax_I,1994,CO2,Natural gas,0,NOK
+nor_tax_I,1994,CO2,Oil,410,NOK
+nor_tax_I,1995,CO2,Coal,155.55,NOK
+nor_tax_I,1995,CO2,Natural gas,0,NOK
+nor_tax_I,1995,CO2,Oil,415,NOK
+nor_tax_I,1996,CO2,Coal,159.3,NOK
+nor_tax_I,1996,CO2,Natural gas,0,NOK
+nor_tax_I,1996,CO2,Oil,425,NOK
+nor_tax_I,1997,CO2,Coal,163.04,NOK
+nor_tax_I,1997,CO2,Natural gas,0,NOK
+nor_tax_I,1997,CO2,Oil,435,NOK
+nor_tax_I,1998,CO2,Coal,166.79,NOK
+nor_tax_I,1998,CO2,Natural gas,0,NOK
+nor_tax_I,1998,CO2,Oil,445,NOK
+nor_tax_I,1999,CO2,Coal,172.41,NOK
+nor_tax_I,1999,CO2,Natural gas,0,NOK
+nor_tax_I,1999,CO2,Oil,460,NOK
+nor_tax_I,2000,CO2,Coal,176.16,NOK
+nor_tax_I,2000,CO2,Natural gas,0,NOK
+nor_tax_I,2000,CO2,Oil,470,NOK
+nor_tax_I,2001,CO2,Coal,179.91,NOK
+nor_tax_I,2001,CO2,Natural gas,0,NOK
+nor_tax_I,2001,CO2,Oil,360,NOK
+nor_tax_I,2002,CO2,Coal,183.66,NOK
+nor_tax_I,2002,CO2,Natural gas,0,NOK
+nor_tax_I,2002,CO2,Oil,365,NOK
+nor_tax_I,2003,CO2,Coal,187.41,NOK
+nor_tax_I,2003,CO2,Natural gas,0,NOK
+nor_tax_I,2003,CO2,Oil,375,NOK
+nor_tax_I,2004,CO2,Coal,187.41,NOK
+nor_tax_I,2004,CO2,Natural gas,0,NOK
+nor_tax_I,2004,CO2,Oil,380,NOK
+nor_tax_I,2005,CO2,Coal,187.41,NOK
+nor_tax_I,2005,CO2,Natural gas,0,NOK
+nor_tax_I,2005,CO2,Oil,390,NOK
+nor_tax_I,2006,CO2,Coal,187.41,NOK
+nor_tax_I,2006,CO2,Natural gas,0,NOK
+nor_tax_I,2006,CO2,Oil,395,NOK
+nor_tax_I,2007,CO2,Coal,187.41,NOK
+nor_tax_I,2007,CO2,Natural gas,0,NOK
+nor_tax_I,2007,CO2,Oil,400,NOK
+nor_tax_I,2008,CO2,Coal,187.41,NOK
+nor_tax_I,2008,CO2,Natural gas,0,NOK
+nor_tax_I,2008,CO2,Oil,410,NOK
+nor_tax_I,2009,CO2,Coal,187.41,NOK
+nor_tax_I,2009,CO2,Natural gas,0,NOK
+nor_tax_I,2009,CO2,Oil,420,NOK
+nor_tax_I,2010,CO2,Coal,187.41,NOK
+nor_tax_I,2010,CO2,Natural gas,0,NOK
+nor_tax_I,2010,CO2,Oil,430,NOK
+nor_tax_I,2011,CO2,Coal,187.41,NOK
+nor_tax_I,2011,CO2,Natural gas,220,NOK
+nor_tax_I,2011,CO2,Oil,440,NOK
+nor_tax_I,2012,CO2,Coal,187.41,NOK
+nor_tax_I,2012,CO2,Natural gas,225,NOK
+nor_tax_I,2012,CO2,Oil,445,NOK
+nor_tax_I,2013,CO2,Coal,187.41,NOK
+nor_tax_I,2013,CO2,Natural gas,230,NOK
+nor_tax_I,2013,CO2,Oil,455,NOK
+nor_tax_I,2014,CO2,Coal,187.41,NOK
+nor_tax_I,2014,CO2,Natural gas,330,NOK
+nor_tax_I,2014,CO2,Oil,465,NOK
+nor_tax_I,2015,CO2,Coal,187.41,NOK
+nor_tax_I,2015,CO2,Natural gas,372.5,NOK
+nor_tax_I,2015,CO2,Oil,475,NOK
+nor_tax_I,2016,CO2,Coal,187.41,NOK
+nor_tax_I,2016,CO2,Natural gas,420,NOK
+nor_tax_I,2016,CO2,Oil,485,NOK
+nor_tax_I,2017,CO2,Coal,187.41,NOK
+nor_tax_I,2017,CO2,Natural gas,450,NOK
+nor_tax_I,2017,CO2,Oil,520,NOK
+nor_tax_I,2018,CO2,Coal,187.41,NOK
+nor_tax_I,2018,CO2,Natural gas,500,NOK
+nor_tax_I,2018,CO2,Oil,580,NOK
+nor_tax_I,2019,CO2,Natural gas,510,NOK
+nor_tax_I,2019,CO2,Oil,590,NOK
+nor_tax_I,2020,CO2,Natural gas,540,NOK
+nor_tax_I,2020,CO2,Oil,590,NOK
+nor_tax_I,2021,CO2,Natural gas,591,NOK
+nor_tax_I,2021,CO2,Oil,591,NOK
+nor_tax_I,2022,CO2,Natural gas,766,NOK
+nor_tax_I,2022,CO2,Oil,766,NOK
+pol_tax,1993,CO2,Coal,0.1,PLN
+pol_tax,1993,CO2,Natural gas,0.1,PLN
+pol_tax,1993,CO2,Oil,0.1,PLN
+pol_tax,1994,CO2,Coal,0.1,PLN
+pol_tax,1994,CO2,Natural gas,0.1,PLN
+pol_tax,1994,CO2,Oil,0.1,PLN
+pol_tax,1995,CO2,Coal,0.1,PLN
+pol_tax,1995,CO2,Natural gas,0.1,PLN
+pol_tax,1995,CO2,Oil,0.1,PLN
+pol_tax,1996,CO2,Coal,0.13,PLN
+pol_tax,1996,CO2,Natural gas,0.13,PLN
+pol_tax,1996,CO2,Oil,0.13,PLN
+pol_tax,1997,CO2,Coal,0.15,PLN
+pol_tax,1997,CO2,Natural gas,0.15,PLN
+pol_tax,1997,CO2,Oil,0.15,PLN
+pol_tax,1998,CO2,Coal,0.15,PLN
+pol_tax,1998,CO2,Natural gas,0.15,PLN
+pol_tax,1998,CO2,Oil,0.15,PLN
+pol_tax,1999,CO2,Coal,0.17,PLN
+pol_tax,1999,CO2,Natural gas,0.17,PLN
+pol_tax,1999,CO2,Oil,0.17,PLN
+pol_tax,2000,CO2,Coal,0.18,PLN
+pol_tax,2000,CO2,Natural gas,0.18,PLN
+pol_tax,2000,CO2,Oil,0.18,PLN
+pol_tax,2001,CO2,Coal,0.19,PLN
+pol_tax,2001,CO2,Natural gas,0.19,PLN
+pol_tax,2001,CO2,Oil,0.19,PLN
+pol_tax,2002,CO2,Coal,0.2,PLN
+pol_tax,2002,CO2,Natural gas,0.2,PLN
+pol_tax,2002,CO2,Oil,0.2,PLN
+pol_tax,2003,CO2,Coal,0.2,PLN
+pol_tax,2003,CO2,Natural gas,0.2,PLN
+pol_tax,2003,CO2,Oil,0.2,PLN
+pol_tax,2004,CO2,Coal,0.2,PLN
+pol_tax,2004,CO2,Natural gas,0.2,PLN
+pol_tax,2004,CO2,Oil,0.2,PLN
+pol_tax,2005,CO2,Coal,0.22,PLN
+pol_tax,2005,CO2,Natural gas,0.22,PLN
+pol_tax,2005,CO2,Oil,0.22,PLN
+pol_tax,2006,CO2,Coal,0.23,PLN
+pol_tax,2006,CO2,Natural gas,0.23,PLN
+pol_tax,2006,CO2,Oil,0.23,PLN
+pol_tax,2007,CO2,Coal,0.23,PLN
+pol_tax,2007,CO2,Natural gas,0.23,PLN
+pol_tax,2007,CO2,Oil,0.23,PLN
+pol_tax,2008,CO2,Coal,0.23,PLN
+pol_tax,2008,CO2,Natural gas,0.23,PLN
+pol_tax,2008,CO2,Oil,0.23,PLN
+pol_tax,2009,CO2,Coal,0.24,PLN
+pol_tax,2009,CO2,Natural gas,0.24,PLN
+pol_tax,2009,CO2,Oil,0.24,PLN
+pol_tax,2010,CO2,Coal,0.24,PLN
+pol_tax,2010,CO2,Natural gas,0.24,PLN
+pol_tax,2010,CO2,Oil,0.24,PLN
+pol_tax,2011,CO2,Coal,0.24,PLN
+pol_tax,2011,CO2,Natural gas,0.24,PLN
+pol_tax,2011,CO2,Oil,0.24,PLN
+pol_tax,2012,CO2,Coal,0.24,PLN
+pol_tax,2012,CO2,Natural gas,0.24,PLN
+pol_tax,2012,CO2,Oil,0.24,PLN
+pol_tax,2013,CO2,Coal,0.24,PLN
+pol_tax,2013,CO2,Natural gas,0.24,PLN
+pol_tax,2013,CO2,Oil,0.24,PLN
+pol_tax,2014,CO2,Coal,0.24,PLN
+pol_tax,2014,CO2,Natural gas,0.24,PLN
+pol_tax,2014,CO2,Oil,0.24,PLN
+pol_tax,2015,CO2,Coal,0.24,PLN
+pol_tax,2015,CO2,Natural gas,0.24,PLN
+pol_tax,2015,CO2,Oil,0.24,PLN
+pol_tax,2016,CO2,Coal,0.29,PLN
+pol_tax,2016,CO2,Natural gas,0.29,PLN
+pol_tax,2016,CO2,Oil,0.29,PLN
+pol_tax,2017,CO2,Coal,0.29,PLN
+pol_tax,2017,CO2,Natural gas,0.29,PLN
+pol_tax,2017,CO2,Oil,0.29,PLN
+pol_tax,2018,CO2,Coal,0.29,PLN
+pol_tax,2018,CO2,Natural gas,0.29,PLN
+pol_tax,2018,CO2,Oil,0.29,PLN
+pol_tax,2019,CO2,Coal,0.29,PLN
+pol_tax,2019,CO2,Natural gas,0.29,PLN
+pol_tax,2019,CO2,Oil,0.29,PLN
+pol_tax,2020,CO2,Coal,0.3,PLN
+pol_tax,2020,CO2,Natural gas,0.3,PLN
+pol_tax,2020,CO2,Oil,0.3,PLN
+pol_tax,2021,CO2,Coal,0.31,PLN
+pol_tax,2021,CO2,Natural gas,0.31,PLN
+pol_tax,2021,CO2,Oil,0.31,PLN
+pol_tax,2022,CO2,Coal,0.32,PLN
+pol_tax,2022,CO2,Natural gas,0.32,PLN
+pol_tax,2022,CO2,Oil,0.32,PLN
+pol_tax,2023,CO2,Coal,0.34,PLN
+pol_tax,2023,CO2,Natural gas,0.34,PLN
+pol_tax,2023,CO2,Oil,0.34,PLN
+pol_tax,2024,CO2,Coal,0.39,PLN
+pol_tax,2024,CO2,Natural gas,0.39,PLN
+pol_tax,2024,CO2,Oil,0.39,PLN
+prt_tax,2015,CO2,Coal,5,EUR
+prt_tax,2015,CO2,Natural gas,5,EUR
+prt_tax,2015,CO2,Oil,5,EUR
+prt_tax,2016,CO2,Coal,6.9,EUR
+prt_tax,2016,CO2,Natural gas,6.9,EUR
+prt_tax,2016,CO2,Oil,6.9,EUR
+prt_tax,2017,CO2,Coal,6.9,EUR
+prt_tax,2017,CO2,Natural gas,6.9,EUR
+prt_tax,2017,CO2,Oil,6.9,EUR
+prt_tax,2018,CO2,Coal,6.9,EUR
+prt_tax,2018,CO2,Natural gas,6.9,EUR
+prt_tax,2018,CO2,Oil,6.9,EUR
+prt_tax,2019,CO2,Coal,12.83,EUR
+prt_tax,2019,CO2,Natural gas,12.83,EUR
+prt_tax,2019,CO2,Oil,12.83,EUR
+prt_tax,2020,CO2,Coal,23.62,EUR
+prt_tax,2020,CO2,Natural gas,23.62,EUR
+prt_tax,2020,CO2,Oil,23.62,EUR
+prt_tax,2021,CO2,Coal,23.62,EUR
+prt_tax,2021,CO2,Natural gas,23.62,EUR
+prt_tax,2021,CO2,Oil,23.62,EUR
+prt_tax,2022,CO2,Coal,24,EUR
+prt_tax,2022,CO2,Natural gas,24,EUR
+prt_tax,2022,CO2,Oil,24,EUR
+prt_tax,2023,CO2,Coal,24,EUR
+prt_tax,2023,CO2,Natural gas,24,EUR
+prt_tax,2023,CO2,Oil,24,EUR
+prt_tax,2024,CO2,Coal,24,EUR
+prt_tax,2024,CO2,Natural gas,24,EUR
+prt_tax,2024,CO2,Oil,24,EUR
+sgp_tax,2019,CH4,All covered fuels and gases,5,SGD
+sgp_tax,2019,CO2,Coal,5,SGD
+sgp_tax,2019,CO2,Natural gas,5,SGD
+sgp_tax,2019,CO2,Oil,5,SGD
+sgp_tax,2019,F-GASES,All covered fuels and gases,5,SGD
+sgp_tax,2019,N2O,All covered fuels and gases,5,SGD
+sgp_tax,2020,CH4,All covered fuels and gases,5,SGD
+sgp_tax,2020,CO2,Coal,5,SGD
+sgp_tax,2020,CO2,Natural gas,5,SGD
+sgp_tax,2020,CO2,Oil,5,SGD
+sgp_tax,2020,F-GASES,All covered fuels and gases,5,SGD
+sgp_tax,2020,N2O,All covered fuels and gases,5,SGD
+sgp_tax,2021,CH4,All covered fuels and gases,5,SGD
+sgp_tax,2021,CO2,Coal,5,SGD
+sgp_tax,2021,CO2,Natural gas,5,SGD
+sgp_tax,2021,CO2,Oil,5,SGD
+sgp_tax,2021,F-GASES,All covered fuels and gases,5,SGD
+sgp_tax,2021,N2O,All covered fuels and gases,5,SGD
+sgp_tax,2022,CH4,All covered fuels and gases,5,SGD
+sgp_tax,2022,CO2,Coal,5,SGD
+sgp_tax,2022,CO2,Natural gas,5,SGD
+sgp_tax,2022,CO2,Oil,5,SGD
+sgp_tax,2022,F-GASES,All covered fuels and gases,5,SGD
+sgp_tax,2022,N2O,All covered fuels and gases,5,SGD
+sgp_tax,2023,CH4,All covered fuels and gases,5,SGD
+sgp_tax,2023,CO2,Coal,5,SGD
+sgp_tax,2023,CO2,Natural gas,5,SGD
+sgp_tax,2023,CO2,Oil,5,SGD
+sgp_tax,2023,F-GASES,All covered fuels and gases,5,SGD
+sgp_tax,2023,N2O,All covered fuels and gases,5,SGD
+sgp_tax,2024,CH4,All covered fuels and gases,25,SGD
+sgp_tax,2024,CO2,Coal,25,SGD
+sgp_tax,2024,CO2,Natural gas,25,SGD
+sgp_tax,2024,CO2,Oil,25,SGD
+sgp_tax,2024,F-GASES,All covered fuels and gases,25,SGD
+sgp_tax,2024,N2O,All covered fuels and gases,25,SGD
+slo_tax,1997,CO2,Coal,4.17,EUR
+slo_tax,1997,CO2,Natural gas,4.17,EUR
+slo_tax,1997,CO2,Oil,4.17,EUR
+slo_tax,1998,CO2,Coal,12.52,EUR
+slo_tax,1998,CO2,Natural gas,12.52,EUR
+slo_tax,1998,CO2,Oil,12.52,EUR
+slo_tax,1999,CO2,Coal,12.52,EUR
+slo_tax,1999,CO2,Natural gas,12.52,EUR
+slo_tax,1999,CO2,Oil,12.52,EUR
+slo_tax,2000,CO2,Coal,12.52,EUR
+slo_tax,2000,CO2,Natural gas,12.52,EUR
+slo_tax,2000,CO2,Oil,12.52,EUR
+slo_tax,2001,CO2,Coal,12.52,EUR
+slo_tax,2001,CO2,Natural gas,12.52,EUR
+slo_tax,2001,CO2,Oil,12.52,EUR
+slo_tax,2002,CO2,Coal,12.52,EUR
+slo_tax,2002,CO2,Natural gas,12.52,EUR
+slo_tax,2002,CO2,Oil,12.52,EUR
+slo_tax,2003,CO2,Coal,12.52,EUR
+slo_tax,2003,CO2,Natural gas,12.52,EUR
+slo_tax,2003,CO2,Oil,12.52,EUR
+slo_tax,2004,CO2,Coal,12.52,EUR
+slo_tax,2004,CO2,Natural gas,12.52,EUR
+slo_tax,2004,CO2,Oil,12.52,EUR
+slo_tax,2005,CO2,Coal,12.52,EUR
+slo_tax,2005,CO2,Natural gas,12.52,EUR
+slo_tax,2005,CO2,Oil,12.52,EUR
+slo_tax,2006,CO2,Coal,12.52,EUR
+slo_tax,2006,CO2,Natural gas,12.52,EUR
+slo_tax,2006,CO2,Oil,12.52,EUR
+slo_tax,2007,CO2,Coal,12.52,EUR
+slo_tax,2007,CO2,Natural gas,12.52,EUR
+slo_tax,2007,CO2,Oil,12.52,EUR
+slo_tax,2008,CO2,Coal,12.52,EUR
+slo_tax,2008,CO2,Natural gas,12.52,EUR
+slo_tax,2008,CO2,Oil,12.52,EUR
+slo_tax,2009,CO2,Coal,12.52,EUR
+slo_tax,2009,CO2,Natural gas,12.52,EUR
+slo_tax,2009,CO2,Oil,12.52,EUR
+slo_tax,2010,CO2,Coal,12.52,EUR
+slo_tax,2010,CO2,Natural gas,12.52,EUR
+slo_tax,2010,CO2,Oil,12.52,EUR
+slo_tax,2011,CO2,Coal,14.4,EUR
+slo_tax,2011,CO2,Natural gas,14.4,EUR
+slo_tax,2011,CO2,Oil,14.4,EUR
+slo_tax,2012,CO2,Coal,14.4,EUR
+slo_tax,2012,CO2,Natural gas,14.4,EUR
+slo_tax,2012,CO2,Oil,14.4,EUR
+slo_tax,2013,CO2,Coal,14.4,EUR
+slo_tax,2013,CO2,Natural gas,14.4,EUR
+slo_tax,2013,CO2,Oil,14.4,EUR
+slo_tax,2014,CO2,Coal,14.4,EUR
+slo_tax,2014,CO2,Natural gas,14.4,EUR
+slo_tax,2014,CO2,Oil,14.4,EUR
+slo_tax,2015,CO2,Coal,17.28,EUR
+slo_tax,2015,CO2,Natural gas,17.28,EUR
+slo_tax,2015,CO2,Oil,17.28,EUR
+slo_tax,2016,CO2,Coal,17.3,EUR
+slo_tax,2016,CO2,Natural gas,17.3,EUR
+slo_tax,2016,CO2,Oil,17.3,EUR
+slo_tax,2017,CO2,Coal,17.3,EUR
+slo_tax,2017,CO2,Natural gas,17.3,EUR
+slo_tax,2017,CO2,Oil,17.3,EUR
+slo_tax,2018,CO2,Coal,17.3,EUR
+slo_tax,2018,CO2,Natural gas,17.3,EUR
+slo_tax,2018,CO2,Oil,17.3,EUR
+slo_tax,2019,CO2,Coal,17.3,EUR
+slo_tax,2019,CO2,Natural gas,17.3,EUR
+slo_tax,2019,CO2,Oil,17.3,EUR
+slo_tax,2020,CO2,Coal,17.3,EUR
+slo_tax,2020,CO2,Natural gas,17.3,EUR
+slo_tax,2020,CO2,Oil,17.3,EUR
+slo_tax,2021,CO2,Coal,17.3,EUR
+slo_tax,2021,CO2,Natural gas,17.3,EUR
+slo_tax,2021,CO2,Oil,17.3,EUR
+slo_tax,2022,CO2,Coal,10.05,EUR
+slo_tax,2022,CO2,Natural gas,10.05,EUR
+slo_tax,2022,CO2,Oil,10.05,EUR
+slo_tax,2023,CO2,Coal,11.56,EUR
+slo_tax,2023,CO2,Natural gas,11.56,EUR
+slo_tax,2023,CO2,Oil,11.56,EUR
+slo_tax,2024,CO2,Coal,17.3,EUR
+slo_tax,2024,CO2,Natural gas,17.3,EUR
+slo_tax,2024,CO2,Oil,17.3,EUR
+swe_tax,1991,CO2,Coal,250,SEK
+swe_tax,1991,CO2,Natural gas,250,SEK
+swe_tax,1991,CO2,Oil,250,SEK
+swe_tax,1992,CO2,Coal,250,SEK
+swe_tax,1992,CO2,Natural gas,250,SEK
+swe_tax,1992,CO2,Oil,250,SEK
+swe_tax,1993,CO2,Coal,320,SEK
+swe_tax,1993,CO2,Natural gas,320,SEK
+swe_tax,1993,CO2,Oil,320,SEK
+swe_tax,1994,CO2,Coal,340,SEK
+swe_tax,1994,CO2,Natural gas,340,SEK
+swe_tax,1994,CO2,Oil,340,SEK
+swe_tax,1995,CO2,Coal,340,SEK
+swe_tax,1995,CO2,Natural gas,340,SEK
+swe_tax,1995,CO2,Oil,340,SEK
+swe_tax,1996,CO2,Coal,370,SEK
+swe_tax,1996,CO2,Natural gas,370,SEK
+swe_tax,1996,CO2,Oil,370,SEK
+swe_tax,1997,CO2,Coal,370,SEK
+swe_tax,1997,CO2,Natural gas,370,SEK
+swe_tax,1997,CO2,Oil,370,SEK
+swe_tax,1998,CO2,Coal,370,SEK
+swe_tax,1998,CO2,Natural gas,370,SEK
+swe_tax,1998,CO2,Oil,370,SEK
+swe_tax,1999,CO2,Coal,370,SEK
+swe_tax,1999,CO2,Natural gas,370,SEK
+swe_tax,1999,CO2,Oil,370,SEK
+swe_tax,2000,CO2,Coal,370,SEK
+swe_tax,2000,CO2,Natural gas,430,SEK
+swe_tax,2000,CO2,Oil,370,SEK
+swe_tax,2001,CO2,Coal,534.49,SEK
+swe_tax,2001,CO2,Natural gas,534.49,SEK
+swe_tax,2001,CO2,Oil,534.49,SEK
+swe_tax,2002,CO2,Coal,629,SEK
+swe_tax,2002,CO2,Natural gas,629,SEK
+swe_tax,2002,CO2,Oil,629,SEK
+swe_tax,2003,CO2,Coal,760.91,SEK
+swe_tax,2003,CO2,Natural gas,760.91,SEK
+swe_tax,2003,CO2,Oil,760.91,SEK
+swe_tax,2004,CO2,Coal,908.91,SEK
+swe_tax,2004,CO2,Natural gas,908.91,SEK
+swe_tax,2004,CO2,Oil,908.91,SEK
+swe_tax,2005,CO2,Coal,912.93,SEK
+swe_tax,2005,CO2,Natural gas,912.93,SEK
+swe_tax,2005,CO2,Oil,912.93,SEK
+swe_tax,2006,CO2,Coal,917.76,SEK
+swe_tax,2006,CO2,Natural gas,917.76,SEK
+swe_tax,2006,CO2,Oil,917.76,SEK
+swe_tax,2007,CO2,Coal,931.84,SEK
+swe_tax,2007,CO2,Natural gas,931.84,SEK
+swe_tax,2007,CO2,Oil,931.84,SEK
+swe_tax,2008,CO2,Coal,1009.05,SEK
+swe_tax,2008,CO2,Natural gas,1009.05,SEK
+swe_tax,2008,CO2,Oil,1009.05,SEK
+swe_tax,2009,CO2,Coal,1052.49,SEK
+swe_tax,2009,CO2,Natural gas,1052.49,SEK
+swe_tax,2009,CO2,Oil,1052.49,SEK
+swe_tax,2010,CO2,Coal,1054.5,SEK
+swe_tax,2010,CO2,Natural gas,1054.5,SEK
+swe_tax,2010,CO2,Oil,1054.5,SEK
+swe_tax,2011,CO2,Coal,1055.71,SEK
+swe_tax,2011,CO2,Natural gas,1055.71,SEK
+swe_tax,2011,CO2,Oil,1055.71,SEK
+swe_tax,2012,CO2,Coal,1084.66,SEK
+swe_tax,2012,CO2,Natural gas,1084.66,SEK
+swe_tax,2012,CO2,Oil,1084.66,SEK
+swe_tax,2013,CO2,Coal,1082.25,SEK
+swe_tax,2013,CO2,Natural gas,1082.25,SEK
+swe_tax,2013,CO2,Oil,1082.25,SEK
+swe_tax,2014,CO2,Coal,1080.64,SEK
+swe_tax,2014,CO2,Natural gas,1080.64,SEK
+swe_tax,2014,CO2,Oil,1080.64,SEK
+swe_tax,2015,CO2,Coal,1126.09,SEK
+swe_tax,2015,CO2,Natural gas,1126.09,SEK
+swe_tax,2015,CO2,Oil,1126.09,SEK
+swe_tax,2016,CO2,Coal,1121.26,SEK
+swe_tax,2016,CO2,Natural gas,1121.26,SEK
+swe_tax,2016,CO2,Oil,1121.26,SEK
+swe_tax,2017,CO2,Coal,1132.92,SEK
+swe_tax,2017,CO2,Natural gas,1132.92,SEK
+swe_tax,2017,CO2,Oil,1132.92,SEK
+swe_tax,2018,CO2,Coal,1152.23,SEK
+swe_tax,2018,CO2,Natural gas,1152.23,SEK
+swe_tax,2018,CO2,Oil,1152.23,SEK
+swe_tax,2019,CO2,Coal,1175.96,SEK
+swe_tax,2019,CO2,Natural gas,1175.96,SEK
+swe_tax,2019,CO2,Oil,1175.96,SEK
+swe_tax,2020,CO2,Coal,1196.87,SEK
+swe_tax,2020,CO2,Natural gas,1196.87,SEK
+swe_tax,2020,CO2,Oil,1196.87,SEK
+swe_tax,2021,CO2,Coal,1205.32,SEK
+swe_tax,2021,CO2,Natural gas,1205.32,SEK
+swe_tax,2021,CO2,Oil,1205.32,SEK
+swe_tax,2022,CO2,Coal,1221,SEK
+swe_tax,2022,CO2,Natural gas,1221,SEK
+swe_tax,2022,CO2,Oil,1221,SEK
+swe_tax,2023,CO2,Coal,1328,SEK
+swe_tax,2023,CO2,Natural gas,1328,SEK
+swe_tax,2023,CO2,Oil,1328,SEK
+swe_tax,2024,CO2,Coal,1451,SEK
+swe_tax,2024,CO2,Natural gas,1451,SEK
+swe_tax,2024,CO2,Oil,1451,SEK
+ukr_tax,2011,CO2,Coal,0.2,UAH
+ukr_tax,2011,CO2,Natural gas,0.2,UAH
+ukr_tax,2011,CO2,Oil,0.2,UAH
+ukr_tax,2012,CO2,Coal,0.22,UAH
+ukr_tax,2012,CO2,Natural gas,0.22,UAH
+ukr_tax,2012,CO2,Oil,0.22,UAH
+ukr_tax,2013,CO2,Coal,0.24,UAH
+ukr_tax,2013,CO2,Natural gas,0.24,UAH
+ukr_tax,2013,CO2,Oil,0.24,UAH
+ukr_tax,2014,CO2,Coal,0.26,UAH
+ukr_tax,2014,CO2,Natural gas,0.26,UAH
+ukr_tax,2014,CO2,Oil,0.26,UAH
+ukr_tax,2017,CO2,Coal,0.37,UAH
+ukr_tax,2017,CO2,Natural gas,0.37,UAH
+ukr_tax,2017,CO2,Oil,0.37,UAH
+ukr_tax,2018,CO2,Coal,0.41,UAH
+ukr_tax,2018,CO2,Natural gas,0.41,UAH
+ukr_tax,2018,CO2,Oil,0.41,UAH
+ukr_tax,2019,CO2,Coal,10,UAH
+ukr_tax,2019,CO2,Natural gas,10,UAH
+ukr_tax,2019,CO2,Oil,10,UAH
+ukr_tax,2020,CO2,Coal,10,UAH
+ukr_tax,2020,CO2,Natural gas,10,UAH
+ukr_tax,2020,CO2,Oil,10,UAH
+ukr_tax,2021,CO2,Coal,10,UAH
+ukr_tax,2021,CO2,Natural gas,10,UAH
+ukr_tax,2021,CO2,Oil,10,UAH
+ukr_tax,2022,CO2,Coal,30,UAH
+ukr_tax,2022,CO2,Natural gas,30,UAH
+ukr_tax,2022,CO2,Oil,30,UAH
+ukr_tax,2023,CO2,Coal,30,UAH
+ukr_tax,2023,CO2,Natural gas,30,UAH
+ukr_tax,2023,CO2,Oil,30,UAH
+ukr_tax,2024,CO2,Coal,30,UAH
+ukr_tax,2024,CO2,Natural gas,30,UAH
+ukr_tax,2024,CO2,Oil,30,UAH
+ury_tax,2022,CO2,Oil,5645.45,UYU
+ury_tax,2023,CO2,Oil,6024,UYU
+ury_tax,2024,CO2,Oil,6373,UYU
+zaf_tax,2019,CO2,Coal,120,ZAR
+zaf_tax,2019,CO2,Natural gas,120,ZAR
+zaf_tax,2019,CO2,Oil,120,ZAR
+zaf_tax,2020,CO2,Coal,127,ZAR
+zaf_tax,2020,CO2,Natural gas,127,ZAR
+zaf_tax,2020,CO2,Oil,127,ZAR
+zaf_tax,2021,CO2,Coal,134,ZAR
+zaf_tax,2021,CO2,Natural gas,134,ZAR
+zaf_tax,2021,CO2,Oil,134,ZAR
+zaf_tax,2022,CO2,Coal,144,ZAR
+zaf_tax,2022,CO2,Natural gas,144,ZAR
+zaf_tax,2022,CO2,Oil,144,ZAR
+zaf_tax,2023,CO2,Coal,159,ZAR
+zaf_tax,2023,CO2,Natural gas,159,ZAR
+zaf_tax,2023,CO2,Oil,159,ZAR
+zaf_tax,2024,CO2,Coal,190,ZAR
+zaf_tax,2024,CO2,Natural gas,190,ZAR
+zaf_tax,2024,CO2,Oil,190,ZAR

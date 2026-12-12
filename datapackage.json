@@ -1,0 +1,319 @@
+{
+  "name": "carbon-pricing",
+  "title": "Carbon Taxes and Emissions Trading Schemes Worldwide",
+  "description": "Carbon taxes and emissions trading schemes around the world, 1990 to 2024: 90 schemes with their start year, tax rates by fuel and yearly allowance prices, from the World Carbon Pricing Database. Of the 83 schemes that started by 2024, 59 began after 2012. Sweden's carbon tax reached 1,451 kronor a tonne in 2024, from 250 in 1991.",
+  "status": "structured",
+  "version": "2026.12.0",
+  "keywords": [
+    "carbon tax by country",
+    "carbon price",
+    "emissions trading systems",
+    "cap and trade",
+    "EU ETS price history",
+    "carbon pricing schemes",
+    "price per tonne of CO2",
+    "carbon tax rates",
+    "China national ETS",
+    "climate policy",
+    "ETS allowance prices",
+    "which countries have a carbon tax"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-NC-SA-4.0",
+      "title": "World Carbon Pricing Database: \"licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License\" (credit Dolphin and Xiahou 2022; non-commercial use; share adaptations under the same licence)",
+      "path": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "World Carbon Pricing Database (Dolphin and Xiahou), release v2025.0.0, raw price and scheme files",
+      "path": "https://github.com/g-dolphin/WorldCarbonPricingDatabase/releases/tag/v2025.0.0"
+    },
+    {
+      "title": "Dolphin, G., Xiahou, Q. World carbon pricing database: sources and methods. Scientific Data 9, 573 (2022)",
+      "path": "https://doi.org/10.1038/s41597-022-01659-x"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-13"
+  },
+  "resources": [
+    {
+      "path": "data/carbon-pricing-schemes.csv",
+      "name": "schemes",
+      "title": "Carbon pricing schemes: one row per carbon tax or emissions trading scheme",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "scheme_id"
+        ],
+        "fields": [
+          {
+            "name": "scheme_id",
+            "type": "string",
+            "description": "Short identifier used by the World Carbon Pricing Database: country code, region code, scheme type."
+          },
+          {
+            "name": "scheme",
+            "type": "string",
+            "description": "Scheme name."
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "carbon tax or emissions trading (cap-and-trade, or a baseline-and-credit system such as Canada's output-based pricing)."
+          },
+          {
+            "name": "jurisdiction",
+            "type": "string",
+            "description": "Where the scheme applies."
+          },
+          {
+            "name": "level",
+            "type": "string",
+            "description": "national, subnational or supranational (EU)."
+          },
+          {
+            "name": "start_year",
+            "type": "year",
+            "description": "Year the scheme started, as the database records it, corrected where noted in the README; where it gives none, the first year with a price."
+          },
+          {
+            "name": "first_price_year",
+            "type": "year",
+            "description": "First year with a tax rate or allowance price in this dataset."
+          },
+          {
+            "name": "last_price_year",
+            "type": "year",
+            "description": "Last year with a price in this dataset. Not an end date: some schemes still run but have no price recorded after this year."
+          },
+          {
+            "name": "gases",
+            "type": "string",
+            "description": "Greenhouse gases the scheme covers, as the database lists them."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/carbon-tax-rates.csv",
+      "name": "tax-rates",
+      "title": "Carbon tax rates by scheme, year, gas and fuel, local currency per tonne",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "scheme_id",
+          "year",
+          "gas",
+          "fuel"
+        ],
+        "foreignKeys": [
+          {
+            "fields": "scheme_id",
+            "reference": {
+              "resource": "schemes",
+              "fields": "scheme_id"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "scheme_id",
+            "type": "string",
+            "description": "Scheme identifier (see schemes)."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year the rate applied."
+          },
+          {
+            "name": "gas",
+            "type": "string",
+            "description": "Gas taxed: CO2, or CH4, N2O, F-gases where a scheme prices them separately."
+          },
+          {
+            "name": "fuel",
+            "type": "string",
+            "description": "Coal, Oil or Natural gas, or All covered fuels and gases where the rate is not set by fuel. Where rates differ within a fuel group, the highest rate."
+          },
+          {
+            "name": "rate",
+            "type": "number",
+            "description": "Tax rate per tonne of CO2 (or CO2-equivalent), in current local currency, before exemptions."
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "ISO 4217 currency code of the rate."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/allowance-prices.csv",
+      "name": "allowance-prices",
+      "title": "Emissions trading allowance prices by year, local currency per tonne",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "scheme_id",
+          "year"
+        ],
+        "foreignKeys": [
+          {
+            "fields": "scheme_id",
+            "reference": {
+              "resource": "schemes",
+              "fields": "scheme_id"
+            }
+          }
+        ],
+        "fields": [
+          {
+            "name": "scheme_id",
+            "type": "string",
+            "description": "Scheme identifier (see schemes)."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "price",
+            "type": "number",
+            "description": "Allowance price per tonne of CO2 (or CO2-equivalent) for the year, in current local currency, as the database records it: an auction or market average, a fixed sale price (Germany, Austria), or for baseline-and-credit systems the compliance (fund) price. RGGI converted from short tons to tonnes, as the database does."
+          },
+          {
+            "name": "currency",
+            "type": "string",
+            "description": "ISO 4217 currency code of the price."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/schemes-started-by-year.csv",
+      "name": "schemes-started",
+      "title": "Carbon pricing schemes started each year, by type, 1990 to 2024",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year",
+          "type"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "type",
+            "type": "string",
+            "description": "carbon tax or emissions trading."
+          },
+          {
+            "name": "started",
+            "type": "integer",
+            "description": "Schemes that started that year."
+          },
+          {
+            "name": "started_to_date",
+            "type": "integer",
+            "description": "Schemes started from 1990 to that year, including any that have since ended."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "schemes-started",
+      "title": "Most carbon pricing schemes started after 2012",
+      "description": "Carbon taxes and emissions trading schemes started since 1990, running total, as the World Carbon Pricing Database lists them. 24 had started by 2012; 83 by 2024. Includes schemes that have since ended.",
+      "resourceName": "schemes-started",
+      "specType": "plot",
+      "spec": {
+        "height": 360,
+        "marginLeft": 48,
+        "x": {
+          "tickFormat": "d",
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Schemes started to date"
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "year",
+            "y": "started_to_date",
+            "stroke": "#b45309",
+            "strokeWidth": 2,
+            "filter": [
+              {
+                "field": "type",
+                "eq": "carbon tax"
+              }
+            ]
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "started_to_date",
+            "stroke": "#2563eb",
+            "strokeWidth": 2,
+            "filter": [
+              {
+                "field": "type",
+                "eq": "emissions trading"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "v": 47,
+                "label": "Carbon taxes 47"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -10,
+            "textAnchor": "end",
+            "fill": "#b45309"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2024,
+                "v": 36,
+                "label": "Emissions trading 36"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": 16,
+            "textAnchor": "end",
+            "fill": "#2563eb"
+          }
+        ]
+      }
+    }
+  ]
+}

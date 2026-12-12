@@ -308,9 +308,10 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dy": 16,
+            "dy": 20,
             "textAnchor": "end",
-            "fill": "#2563eb"
+            "fill": "#2563eb",
+            "dx": 0
           }
         ]
       }

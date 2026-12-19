@@ -1,7 +1,7 @@
 {
   "name": "carbon-pricing",
   "title": "Carbon Taxes and Emissions Trading Schemes Worldwide",
-  "description": "Carbon taxes and emissions trading schemes around the world, 1990 to 2024: 90 schemes with their start year, tax rates by fuel and yearly allowance prices, from the World Carbon Pricing Database. Of the 83 schemes that started by 2024, 59 began after 2012. Sweden's carbon tax reached 1,451 kronor a tonne in 2024, from 250 in 1991.",
+  "description": "Of the 83 carbon pricing schemes that had started by 2024, 59 began after 2012; Sweden's carbon tax reached 1,451 kronor a tonne in 2024, from 250 in 1991. Carbon taxes and emissions trading schemes around the world, 1990 to 2024: 90 schemes with their start year, tax rates by fuel and yearly allowance prices, from the World Carbon Pricing Database.",
   "status": "structured",
   "version": "2026.12.0",
   "keywords": [
@@ -258,7 +258,7 @@
             "type": "line",
             "x": "year",
             "y": "started_to_date",
-            "stroke": "#b45309",
+            "stroke": "#111827",
             "strokeWidth": 2,
             "filter": [
               {
@@ -271,7 +271,7 @@
             "type": "line",
             "x": "year",
             "y": "started_to_date",
-            "stroke": "#2563eb",
+            "stroke": "#8b929d",
             "strokeWidth": 2,
             "filter": [
               {
@@ -294,7 +294,7 @@
             "text": "label",
             "dy": -10,
             "textAnchor": "end",
-            "fill": "#b45309"
+            "fill": "#111827"
           },
           {
             "type": "text",
@@ -310,7 +310,7 @@
             "text": "label",
             "dy": 0,
             "textAnchor": "end",
-            "fill": "#2563eb",
+            "fill": "#8b929d",
             "dx": 0
           }
         ]

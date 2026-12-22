@@ -27,4 +27,5 @@ jobs:
           done
           npm install --silent --no-save --prefix checker/site/stories @mdx-js/mdx@3.1.1 remark-gfm@4.0.1 remark-math@6.0.0
       - name: Check
-        run: node checker/scripts/dataset-check.mjs dataset --new --name "${GITHUB_REPOSITORY#*/}"
+        # Stock level, not --new: the source's own terms are recorded, not an open licence (Factory decision, 4 Dec 2026)
+        run: node checker/scripts/dataset-check.mjs dataset --name "${GITHUB_REPOSITORY#*/}"

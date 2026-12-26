@@ -239,7 +239,7 @@
     {
       "name": "schemes-started",
       "title": "Most carbon pricing schemes started after 2012",
-      "description": "Carbon taxes and emissions trading schemes started since 1990, running total, as the World Carbon Pricing Database lists them. 24 had started by 2012; 83 by 2024. Includes schemes that have since ended.",
+      "description": "Carbon taxes (black) and emissions trading schemes (grey) started since 1990, running total, as the World Carbon Pricing Database lists them. 24 had started by 2012; 83 by 2024. Includes schemes that have since ended.",
       "resourceName": "schemes-started",
       "specType": "plot",
       "spec": {

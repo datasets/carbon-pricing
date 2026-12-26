@@ -3,7 +3,7 @@ Putting a price on carbon is mostly a recent idea. Finland started the first car
 ## What stands out
 
 - **Most schemes are young.** 24 schemes had started by 2012 and 83 by 2024: 47 carbon taxes and 36 emissions trading schemes. Of the 59 that started after 2012, 26 are in Canada and Mexico, most of them (21) run by provinces and states.
-- **Sweden's carbon tax is almost six times what it was in 1991**: 1,451 kronor a tonne in 2024, from 250 kronor. Switzerland's rose from 12 to 120 francs between 2008 and 2022, and Canada's federal fuel charge from 20 to 80 dollars between 2019 and 2024.
+- **Sweden's carbon tax is almost six times what it was in 1991**: 1,451 kronor a tonne in 2024, from 250 kronor. Switzerland's rose from 12 to 120 francs between 2008 and 2022, and Canada's federal fuel charge from 20 to 80 dollars between 2019 and 2024. Canada [ended that charge](https://www.canada.ca/en/department-finance/news/2025/03/removing-the-consumer-carbon-price-effective-april-1-2025.html) on 1 April 2025, after this data stops.
 - **Trading prices have climbed too.** The northeastern US states' RGGI allowances went from 5 dollars a tonne in 2018 to 23 dollars in 2024. Switzerland's emissions trading price rose from 7 francs in 2018 to 81 francs in 2023, then fell to 60 in 2024.
 
 ## Data
